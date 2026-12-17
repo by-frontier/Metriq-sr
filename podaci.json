@@ -1,0 +1,200 @@
+{
+  "updated": "10.12.2026 17:15",
+  "dealers": {
+    "ah5": [
+      {
+        "id": "gaga",
+        "name": "Gaga",
+        "sell": 71005,
+        "buy": 65504,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "zs",
+        "name": "Zlatni Standard",
+        "sell": 71307,
+        "buy": 66249,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "tavex",
+        "name": "Tavex",
+        "sell": 71702,
+        "buy": 68199,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "as",
+        "name": "Zlatara AS",
+        "sell": null,
+        "buy": null,
+        "stale": false,
+        "unavailable": true,
+        "note": "Cena na upit"
+      }
+    ],
+    "ah10": [
+      {
+        "id": "gaga",
+        "name": "Gaga",
+        "sell": 137625,
+        "buy": 131008,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "zs",
+        "name": "Zlatni Standard",
+        "sell": 138734,
+        "buy": 130608,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "tavex",
+        "name": "Tavex",
+        "sell": 139732,
+        "buy": 133646,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "as",
+        "name": "Zlatara AS",
+        "sell": null,
+        "buy": null,
+        "stale": false,
+        "unavailable": true,
+        "note": "Cena na upit"
+      }
+    ],
+    "ah1oz": [
+      {
+        "id": "gaga",
+        "name": "Gaga",
+        "sell": 425641,
+        "buy": 407480,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "zs",
+        "name": "Zlatni Standard",
+        "sell": 430975,
+        "buy": 409014,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "tavex",
+        "name": "Tavex",
+        "sell": 429709,
+        "buy": 412822,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "as",
+        "name": "Zlatara AS",
+        "sell": null,
+        "buy": null,
+        "stale": false,
+        "unavailable": true,
+        "note": "Cena na upit"
+      }
+    ],
+    "phil1oz": [
+      {
+        "id": "gaga",
+        "name": "Gaga",
+        "sell": 7220,
+        "buy": 4733,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "zs",
+        "name": "Zlatni Standard",
+        "sell": null,
+        "buy": null,
+        "stale": false,
+        "unavailable": true,
+        "note": "Nema u ponudi"
+      },
+      {
+        "id": "tavex",
+        "name": "Tavex",
+        "sell": 6959,
+        "buy": 4999,
+        "stale": false,
+        "unavailable": false
+      },
+      {
+        "id": "as",
+        "name": "Zlatara AS",
+        "sell": null,
+        "buy": null,
+        "stale": false,
+        "unavailable": true,
+        "note": "Cena na upit"
+      }
+    ]
+  },
+  "fed": {
+    "rate": "4,00% – 4,25%",
+    "meeting": "8–9. dec 2026.",
+    "signal": "Podignuto +25 bps",
+    "note": "Odluka 9. dec: 4,00% – 4,25%"
+  },
+  "forecasts": {
+    "ubs": {
+      "title": "UBS (dec 2026)",
+      "target": 5000,
+      "note": "Prosek 2027: 4.600 $"
+    },
+    "gs": {
+      "title": "Goldman Sachs (nov 2026)",
+      "target": 4650,
+      "note": "Bazni scenario stabilnih stopa"
+    },
+    "jpm": {
+      "title": "J.P. Morgan (dec 2026)",
+      "target": 4500,
+      "note": "Prosek 2027: 4.100 $ · Srebro: 56 $"
+    }
+  },
+  "spot": {
+    "xau": 3769.2,
+    "xag": 44.99,
+    "eurUsd": 1.0852,
+    "eurRsd": 117.02,
+    "usdRsd": 107.83
+  },
+  "news": [
+    {
+      "title": "Zlato i srebro prate očekivanja oko kamatnih stopa Fed-a i kursa dolara",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/markets/commodities",
+      "time": "09:15"
+    },
+    {
+      "title": "Potražnja centralnih banaka i ETF fondova drži podršku za XAU/USD",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/gold/",
+      "time": "08:40"
+    },
+    {
+      "title": "Industrijska potražnja za srebrom i odnos Au/Ag u fokusu investitora",
+      "source": "Berza",
+      "url": "https://www.bloomberg.com/markets",
+      "time": "08:05"
+    }
+  ],
+  "history": {
+    "hourly": [],
+    "daily": []
+  }
+}

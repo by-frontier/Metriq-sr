@@ -2295,6 +2295,39 @@
       border-radius: 2px !important;
     }
 
+  
+    /* PWA Install button across all 4 modes */
+    #pwaInstallBtn {
+      background: rgba(251, 191, 36, 0.12);
+      border-color: rgba(251, 191, 36, 0.55);
+      color: #fde68a;
+    }
+    #pwaInstallBtn:hover {
+      background: rgba(251, 191, 36, 0.22);
+      border-color: rgba(251, 191, 36, 0.85);
+    }
+    body.ui-light #pwaInstallBtn {
+      background: rgba(217, 119, 6, 0.10);
+      border-color: rgba(180, 83, 9, 0.45);
+      color: #92400e;
+    }
+    body.ui-industrial #pwaInstallBtn {
+      border-radius: 0.25rem;
+      border-color: rgba(212, 175, 55, 0.65);
+      background: rgba(212, 175, 55, 0.12);
+      color: #f3d27a;
+    }
+    body.ui-light.ui-industrial #pwaInstallBtn {
+      background: rgba(138, 102, 34, 0.12);
+      border-color: rgba(138, 102, 34, 0.55);
+      color: #5c4314;
+    }
+    body.ui-light #pwaInstallHint {
+      color: #475569;
+    }
+    body.ui-light.ui-industrial #pwaInstallHint {
+      color: #5c4d35;
+    }
   </style>
 </head>
 <body id="appBody" class="text-slate-100 min-h-screen pb-10 transition-colors duration-300" style="background: linear-gradient(135deg, #06283d 0%, #0d4a6b 50%, #041b29 100%);">
@@ -2340,6 +2373,22 @@
                 <button type="button" data-color-mode="light" class="color-mode-btn px-2 py-1.5 rounded-xl text-[11px] font-semibold bg-slate-900/90 border border-slate-700 text-slate-300 hover:border-slate-400 transition text-center">
                   Svetli
                 </button>
+              </div>
+
+              <div id="pwaInstallSection" class="pt-1.5 mt-1 border-t border-slate-800/90 flex flex-col gap-1">
+                <div class="text-[11px] uppercase tracking-wider text-slate-400 px-1.5">Aplikacija</div>
+                <button id="pwaInstallBtn" type="button" class="w-full px-2.5 py-2 rounded-xl border text-left flex items-center gap-2 transition cursor-pointer">
+                  <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3v12"></path>
+                    <path d="m7 10 5 5 5-5"></path>
+                    <path d="M5 21h14"></path>
+                  </svg>
+                  <span class="min-w-0">
+                    <span class="block text-[11px] font-bold leading-tight">Instaliraj aplikaciju</span>
+                    <span class="block text-[10px] opacity-80 leading-tight">Dodaj na početni ekran</span>
+                  </span>
+                </button>
+                <div id="pwaInstallHint" class="hidden text-[10px] leading-snug text-slate-300 px-1.5 pt-0.5"></div>
               </div>
             </div>
           </div>
@@ -6165,6 +6214,50 @@
         if (quarterlyNoteChevEl) quarterlyNoteChevEl.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
       });
     }
+  </script>
+  <script>
+    (function () {
+      let deferredInstallPrompt = null;
+      const section = document.getElementById('pwaInstallSection');
+      const btn = document.getElementById('pwaInstallBtn');
+      const hint = document.getElementById('pwaInstallHint');
+      if (!section || !btn || !hint) return;
+
+      const isStandalone = () =>
+        (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+        window.navigator.standalone === true;
+
+      if (isStandalone()) {
+        section.classList.add('hidden');
+        return;
+      }
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        section.classList.remove('hidden');
+      });
+
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        section.classList.add('hidden');
+      });
+
+      btn.addEventListener('click', async () => {
+        if (deferredInstallPrompt) {
+          deferredInstallPrompt.prompt();
+          try {
+            await deferredInstallPrompt.userChoice;
+          } catch (_) {}
+          deferredInstallPrompt = null;
+          hint.classList.add('hidden');
+          return;
+        }
+        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+        hint.textContent = isIOS ? 'iPhone (Safari): tapni Deli → Dodaj na početni ekran.' : 'Android (Chrome): meni ⋮ → Instaliraj aplikaciju / Dodaj na početni ekran.';
+        hint.classList.toggle('hidden');
+      });
+    })();
   </script>
 </body>
 </html>

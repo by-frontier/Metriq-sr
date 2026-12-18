@@ -1,4 +1,9 @@
-# Metriq — Zlato & Srebro Berza (GitHub Pages + Automatsko ažuriranje)
+# Metriq — Zlato & Srebro Berza
+
+## 📲 [Otvori i instaliraj Metriq](https://by-frontier.github.io/Metriq-sr/)
+
+- **Android (Chrome / Edge):** otvori link iznad → ikonica zupčanika ⚙️ → **Instaliraj aplikaciju** (ili meni **⋮ → Instaliraj aplikaciju**).
+- **iPhone (Safari):** otvori link iznad → dugme **Deli** → **Dodaj na početni ekran**.
 
 ## Brzo podešavanje (4 koraka)
 

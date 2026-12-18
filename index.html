@@ -3613,8 +3613,7 @@
       const labels = offsets.map((h) => {
         const d = new Date(now.getTime() - h * 3600 * 1000);
         const hh = String(d.getHours()).padStart(2, '0');
-        const isYesterday = d.getDate() !== now.getDate() || d.getMonth() !== now.getMonth();
-        return isYesterday ? `Juče ${hh}:00` : `${hh}:00`;
+        return `${hh}:00`;
       });
       const nowHH = String(now.getHours()).padStart(2, '0');
       const nowMM = String(now.getMinutes()).padStart(2, '0');
@@ -3804,10 +3803,9 @@
         const spanOk = pts.length >= 6 && (pts[pts.length - 1].t - pts[0].t) >= 18 * 3600 * 1000;
         if (spanOk) {
           const pastPts = pts.filter((p) => p.ts !== curHourKey);
-          const sampled = downsamplePoints(pastPts, 15);
+          const sampled = downsamplePoints(pastPts, 9);
           const labels = sampled.map((p) => {
-            const isYesterday = p.d.getDate() !== nowD.getDate() || p.d.getMonth() !== nowD.getMonth();
-            return isYesterday ? `Juče ${pad(p.d.getHours())}:00` : `${pad(p.d.getHours())}:00`;
+            return `${pad(p.d.getHours())}:00`;
           });
           const vals = sampled.map((p) => p.v);
           labels.push(nowLabel);
@@ -3847,7 +3845,7 @@
         const spanOk = pts.length >= 8 && (pts[pts.length - 1].t - pts[0].t) >= 48 * 3600 * 1000;
         if (spanOk) {
           const pastPts = pts.filter((p) => p.ts !== curHourKey);
-          const sampled = downsamplePoints(pastPts, 15);
+          const sampled = downsamplePoints(pastPts, 9);
           const labels = sampled.map((p) => `${pad(p.d.getDate())}.${pad(p.d.getMonth() + 1)} ${pad(p.d.getHours())}:00`);
           const vals = sampled.map((p) => p.v);
           labels.push('Sad');
@@ -4098,7 +4096,7 @@
                 ticks: {
                   color: '#94a3b8',
                   font: { size: 11 },
-                  callback: (v) => `${fmtNum(v, 0)}`
+                  callback: (v) => `${fmtNum(v, 2)}`
                 },
                 grid: { color: 'rgba(148,163,184,0.1)' }
               }

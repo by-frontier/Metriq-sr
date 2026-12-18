@@ -1,28 +1,28 @@
 {
-  "updated": "18.12.2026 01:22",
+  "updated": "18.12.2026 08:57",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 70579,
-        "buy": 65103,
+        "sell": 70270,
+        "buy": 64804,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 70788,
-        "buy": 65762,
+        "sell": 70494,
+        "buy": 65494,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 71137,
-        "buy": 67571,
+        "sell": 70822,
+        "buy": 67295,
         "stale": false,
         "unavailable": false
       },
@@ -40,24 +40,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 137070,
-        "buy": 130206,
+        "sell": 136454,
+        "buy": 129608,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 138321,
-        "buy": 130222,
+        "sell": 137711,
+        "buy": 129660,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 138629,
-        "buy": 132413,
+        "sell": 138016,
+        "buy": 131871,
         "stale": false,
         "unavailable": false
       },
@@ -75,24 +75,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 422134,
-        "buy": 404988,
+        "sell": 420217,
+        "buy": 403127,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 424918,
-        "buy": 404227,
+        "sell": 423044,
+        "buy": 402480,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 409012,
-        "buy": 409012,
+        "sell": 407339,
+        "buy": 407339,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6979,
-        "buy": 4745,
+        "sell": 6918,
+        "buy": 4688,
         "stale": false,
         "unavailable": false
       },
@@ -127,8 +127,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 7069,
-        "buy": 5079,
+        "sell": 6983,
+        "buy": 5014,
         "stale": false,
         "unavailable": false
       },
@@ -167,13 +167,19 @@
     }
   },
   "spot": {
-    "xau": 3689.23,
-    "xag": 43.24,
+    "xau": 3670.83,
+    "xag": 42.67,
     "eurUsd": 1.0714,
     "eurRsd": 117.79,
     "usdRsd": 109.94
   },
   "news": [
+    {
+      "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
+      "time": "06:09"
+    },
     {
       "title": "‘Give Back the Gold!’ Milei Under Pressure After Argentina Sends Bars to UK",
       "source": "Bloomberg",
@@ -203,12 +209,6 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
       "time": "21:39"
-    },
-    {
-      "title": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGw2SUFKTFNRcVV3YjlWdmdRT1hIWFB3X0ZybG1uVl9oSEd0V1hMbG1wek9ucm1RS2pTUUZXNWFXYkh5MFlhZ1NtLUdGM1c5a3RQUU4tLXc4OV9MaTd4MnBCVDlnbHRqRms0a1A0MUxoMk41Q0NLcG10NTUyUDNqOXR2ZFBqbHFpdEdTSU1PWWhIWU55eDNqNzRXWHlxZC1yb3BjTjBUd0JyaHdxeTFz?oc=5",
-      "time": "11:46"
     }
   ],
   "history": {
@@ -217,13 +217,18 @@
         "ts": "2026-12-18T01:00",
         "xau": 3689.23,
         "xag": 43.24
+      },
+      {
+        "ts": "2026-12-18T08:00",
+        "xau": 3670.83,
+        "xag": 42.67
       }
     ],
     "daily": [
       {
         "date": "2026-12-18",
-        "xau": 3689.23,
-        "xag": 43.24
+        "xau": 3670.83,
+        "xag": 42.67
       }
     ]
   }

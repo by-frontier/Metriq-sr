@@ -2328,6 +2328,829 @@
     body.ui-light.ui-industrial #pwaInstallHint {
       color: #5c4d35;
     }
+
+    /* Live/Uživo clock pill: dot left, tight 2-line text, balanced in all 4 modes (incl. Da Vinči light) */
+    #exchangeStatusConsole > div.grid {
+      min-width: 0;
+      overflow: hidden;
+    }
+    #liveStatusPill {
+      box-sizing: border-box !important;
+      max-width: 100% !important;
+      min-width: 0 !important;
+      height: 3rem !important;
+      overflow: hidden !important;
+      white-space: nowrap !important;
+      margin: 0 !important;
+      padding-left: 0.75rem !important;
+      padding-right: 0.625rem !important;
+      gap: 0.625rem !important;
+      justify-content: flex-start !important;
+    }
+    #liveSyncStatus {
+      white-space: nowrap !important;
+      overflow: hidden !important;
+      text-overflow: ellipsis !important;
+      min-width: 0 !important;
+      line-height: 1 !important;
+      margin-top: 2px !important;
+      margin-bottom: 0 !important;
+    }
+    #liveSyncTime {
+      white-space: nowrap !important;
+      line-height: 1 !important;
+      margin-top: 1px !important;
+      margin-bottom: 2px !important;
+    }
+    #saveIndicator.opacity-0 {
+      display: none !important;
+    }
+    #auAgRatioBadge {
+      height: 3rem !important;
+    }
+    body.ui-light #liveSyncTime {
+      color: #047857 !important;
+    }
+    body.ui-industrial #liveStatusPill,
+    body.ui-industrial #auAgRatioBadge {
+      border-radius: 0.25rem !important;
+    }
+    body.ui-light.ui-industrial #liveStatusPill {
+      position: relative !important;
+      height: 3rem !important;
+      border-radius: 0.25rem !important;
+      border: 1.5px solid #047857 !important;
+      background: linear-gradient(135deg, #d7ede3 0%, #c1e3d4 100%) !important;
+      box-shadow: 0 1px 3px rgba(28, 25, 23, 0.12) !important;
+    }
+    body.ui-light.ui-industrial #liveSyncStatus {
+      color: #064e3b !important;
+      letter-spacing: 0.01em !important;
+      line-height: 1 !important;
+      margin-top: 3px !important;
+    }
+    body.ui-light.ui-industrial #liveSyncTime {
+      color: #065f46 !important;
+      line-height: 1 !important;
+      margin-top: 1px !important;
+      margin-bottom: 3px !important;
+    }
+    body.ui-light.ui-industrial #auAgRatioBadge {
+      height: 3rem !important;
+      border-radius: 0.25rem !important;
+    }
+
+    /* === v114: Usklađen profesionalni svetli dizajn (Klasičan svetli & Da Vinči svetli) ===
+       - Pozadina aplikacije ostaje postojeća (nepromenjena)
+       - Kartice: svetlija skladna nijansa
+       - Dugmad: čisto bela sa posebnim bojom okvira
+       - Tamni režimi ostaju 100% netaknuti
+    */
+
+    /* --- 1. KLASIČAN SVETLI (pozadina: #b8c9dc -> #d4e1ee -> #bccde0) --- */
+    body.ui-light:not(.ui-industrial) header > div.max-w-2xl,
+    body.ui-light:not(.ui-industrial) section,
+    body.ui-light:not(.ui-industrial) #unifiedMetalCard,
+    body.ui-light:not(.ui-industrial) #unified3gCard,
+    body.ui-light:not(.ui-industrial) #exchangeStatusConsole,
+    body.ui-light:not(.ui-industrial) #themePicker,
+    body.ui-light:not(.ui-industrial) #ratioPulseCard,
+    body.ui-light:not(.ui-industrial) #cryptoGoldCard,
+    body.ui-light:not(.ui-industrial) #marketNewsCard,
+    body.ui-light:not(.ui-industrial) #calcModal > div,
+    body.ui-light:not(.ui-industrial) #calcBody > div:first-child,
+    body.ui-light:not(.ui-industrial) #calcBody > div.bg-slate-950\/60 {
+      background: linear-gradient(180deg, #f1f6fb 0%, #e6eef7 100%) !important;
+      background-image: linear-gradient(180deg, #f1f6fb 0%, #e6eef7 100%) !important;
+      border: 1.5px solid #3b6ea5 !important;
+      box-shadow: 0 8px 20px rgba(30, 58, 138, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.75) !important;
+      color: #0f172a !important;
+    }
+    body.ui-light:not(.ui-industrial) #exchangeStatusConsole > div.grid,
+    body.ui-light:not(.ui-industrial) #exchangeDetailsDrawer,
+    body.ui-light:not(.ui-industrial) #zsbBrandPill {
+      background: #eaf1f8 !important;
+      background-image: none !important;
+      border-color: #4f7fb3 !important;
+      color: #0f172a !important;
+    }
+    /* Bela dugmad sa posebnim safirno-čeličnim okvirom */
+    body.ui-light:not(.ui-industrial) #viewTabs {
+      background: #e2ebf5 !important;
+      border: 1px solid #6b93be !important;
+    }
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab,
+    body.ui-light:not(.ui-industrial) .xau-range-btn,
+    body.ui-light:not(.ui-industrial) .xag-range-btn,
+    body.ui-light:not(.ui-industrial) .unified-3g-range-btn,
+    body.ui-light:not(.ui-industrial) .unified-3g-metal-btn,
+    body.ui-light:not(.ui-industrial) #fxToggleBtn,
+    body.ui-light:not(.ui-industrial) #btnNotify,
+    body.ui-light:not(.ui-industrial) #btnRefreshLive,
+    body.ui-light:not(.ui-industrial) #quarterlyNoteBtn,
+    body.ui-light:not(.ui-industrial) #auAgRatioBadge,
+    body.ui-light:not(.ui-industrial) #liveStatusPill,
+    body.ui-light:not(.ui-industrial) #xauPriceHeroBtn,
+    body.ui-light:not(.ui-industrial) #xagPriceHeroBtn,
+    body.ui-light:not(.ui-industrial) #themePicker button,
+    body.ui-light:not(.ui-industrial) #pwaInstallBtn,
+    body.ui-light:not(.ui-industrial) #btnAddCalcRow,
+    body.ui-light:not(.ui-industrial) #btnResetCalc,
+    body.ui-light:not(.ui-industrial) #themeToggleBtn {
+      background: #ffffff !important;
+      background-image: none !important;
+      border: 1.5px solid #4f7fb3 !important;
+      color: #0f172a !important;
+      box-shadow: 0 2px 5px rgba(30, 58, 138, 0.08) !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveStatusPill {
+      border-color: #10b981 !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveSyncStatus,
+    body.ui-light:not(.ui-industrial) #liveSyncTime {
+      color: #065f46 !important;
+    }
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab[class*="bg-amber-"],
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab[class*="from-amber-"],
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab.bg-blue-600,
+    body.ui-light:not(.ui-industrial) .xau-range-btn[class*="bg-amber-"],
+    body.ui-light:not(.ui-industrial) .xag-range-btn[class*="bg-slate-200"],
+    body.ui-light:not(.ui-industrial) .xag-range-btn[class*="bg-amber-"],
+    body.ui-light:not(.ui-industrial) #themePicker .ui-style-btn.border-amber-300,
+    body.ui-light:not(.ui-industrial) #themePicker .color-mode-btn.border-amber-300 {
+      background: #ffffff !important;
+      border: 2px solid #1d4ed8 !important;
+      color: #1e3a8a !important;
+      box-shadow: 0 3px 8px rgba(29, 78, 216, 0.16) !important;
+    }
+    body.ui-light:not(.ui-industrial) #fxDrawer input,
+    body.ui-light:not(.ui-industrial) #calcModal input,
+    body.ui-light:not(.ui-industrial) #calcModal select,
+    body.ui-light:not(.ui-industrial) section input,
+    body.ui-light:not(.ui-industrial) section select {
+      background: #ffffff !important;
+      border: 1.5px solid #6b93be !important;
+      color: #0f172a !important;
+    }
+    body.ui-light:not(.ui-industrial) #auAgRatioBadge svg,
+    body.ui-light:not(.ui-industrial) #auAgRatioBadge span {
+      color: #1e3a8a !important;
+    }
+
+    /* --- 2. DA VINČI SVETLI (pozadina: #dfd5c3 -> #d1c5af -> #c3b59c) --- */
+    body.ui-light.ui-industrial header > div.max-w-2xl,
+    body.ui-light.ui-industrial section,
+    body.ui-light.ui-industrial #unifiedMetalCard,
+    body.ui-light.ui-industrial #unified3gCard,
+    body.ui-light.ui-industrial #exchangeStatusConsole,
+    body.ui-light.ui-industrial #themePicker,
+    body.ui-light.ui-industrial #ratioPulseCard,
+    body.ui-light.ui-industrial #cryptoGoldCard,
+    body.ui-light.ui-industrial #marketNewsCard,
+    body.ui-light.ui-industrial #calcModal > div,
+    body.ui-light.ui-industrial #calcBody > div:first-child,
+    body.ui-light.ui-industrial #calcBody > div.bg-slate-950\/60 {
+      background: linear-gradient(180deg, #f8f3ea 0%, #efe7d9 100%) !important;
+      background-image: linear-gradient(180deg, #f8f3ea 0%, #efe7d9 100%) !important;
+      border: 1.5px solid #8c5a2b !important;
+      box-shadow: 0 8px 20px rgba(68, 42, 18, 0.12), inset 0 1px 0 rgba(255, 253, 248, 0.85) !important;
+      color: #292018 !important;
+    }
+    body.ui-light.ui-industrial #exchangeStatusConsole > div.grid,
+    body.ui-light.ui-industrial #exchangeDetailsDrawer,
+    body.ui-light.ui-industrial #zsbBrandPill {
+      background: #f2eadc !important;
+      background-image: none !important;
+      border-color: #9a6b3d !important;
+      color: #292018 !important;
+    }
+    /* Bela dugmad sa posebnim bronzanim okvirom */
+    body.ui-light.ui-industrial #viewTabs {
+      background: #ebe2d2 !important;
+      border: 1px solid #9a6b3d !important;
+    }
+    body.ui-light.ui-industrial #viewTabs .view-tab,
+    body.ui-light.ui-industrial .xau-range-btn,
+    body.ui-light.ui-industrial .xag-range-btn,
+    body.ui-light.ui-industrial .unified-3g-range-btn,
+    body.ui-light.ui-industrial .unified-3g-metal-btn,
+    body.ui-light.ui-industrial #fxToggleBtn,
+    body.ui-light.ui-industrial #btnNotify,
+    body.ui-light.ui-industrial #btnRefreshLive,
+    body.ui-light.ui-industrial #quarterlyNoteBtn,
+    body.ui-light.ui-industrial #auAgRatioBadge,
+    body.ui-light.ui-industrial #liveStatusPill,
+    body.ui-light.ui-industrial #xauPriceHeroBtn,
+    body.ui-light.ui-industrial #xagPriceHeroBtn,
+    body.ui-light.ui-industrial #themePicker button,
+    body.ui-light.ui-industrial #pwaInstallBtn,
+    body.ui-light.ui-industrial #btnAddCalcRow,
+    body.ui-light.ui-industrial #btnResetCalc,
+    body.ui-light.ui-industrial #themeToggleBtn {
+      background: #ffffff !important;
+      background-image: none !important;
+      border: 1.5px solid #9a6b3d !important;
+      color: #292018 !important;
+      box-shadow: 0 2px 5px rgba(68, 42, 18, 0.08) !important;
+    }
+    body.ui-light.ui-industrial #liveStatusPill {
+      border-color: #047857 !important;
+    }
+    body.ui-light.ui-industrial #liveSyncStatus,
+    body.ui-light.ui-industrial #liveSyncTime {
+      color: #064e3b !important;
+    }
+    body.ui-light.ui-industrial #viewTabs .view-tab[class*="bg-amber-"],
+    body.ui-light.ui-industrial #viewTabs .view-tab[class*="from-amber-"],
+    body.ui-light.ui-industrial #viewTabs .view-tab.bg-blue-600,
+    body.ui-light.ui-industrial .xau-range-btn[class*="bg-amber-"],
+    body.ui-light.ui-industrial .xag-range-btn[class*="bg-slate-200"],
+    body.ui-light.ui-industrial .xag-range-btn[class*="bg-amber-"],
+    body.ui-light.ui-industrial #themePicker .ui-style-btn.border-amber-300,
+    body.ui-light.ui-industrial #themePicker .color-mode-btn.border-amber-300 {
+      background: #ffffff !important;
+      border: 2px solid #854d0e !important;
+      color: #5c3208 !important;
+      box-shadow: 0 3px 8px rgba(133, 77, 14, 0.16) !important;
+    }
+    body.ui-light.ui-industrial #fxDrawer input,
+    body.ui-light.ui-industrial #calcModal input,
+    body.ui-light.ui-industrial #calcModal select,
+    body.ui-light.ui-industrial section input,
+    body.ui-light.ui-industrial section select {
+      background: #ffffff !important;
+      border: 1.5px solid #9a6b3d !important;
+      color: #292018 !important;
+    }
+    body.ui-light.ui-industrial #auAgRatioBadge svg,
+    body.ui-light.ui-industrial #auAgRatioBadge span {
+      color: #78350f !important;
+    }
+
+    /* === v114 MODERN WHITE + COLOR POLISH: KLASIČAN SVETLI & DA VINČI SVETLI === */
+
+    /* --- 1. KLASIČAN + SVETLI (Pure White + Crisp Fintech Color Accents) --- */
+    body.ui-light:not(.ui-industrial) {
+      background:
+        radial-gradient(circle at 12% 8%, rgba(59, 130, 246, 0.10), transparent 42%),
+        radial-gradient(circle at 88% 12%, rgba(245, 158, 11, 0.12), transparent 40%),
+        linear-gradient(160deg, #f8fafc 0%, #f1f5f9 55%, #eef2f7 100%) !important;
+      color: #0f172a !important;
+    }
+    body.ui-light:not(.ui-industrial) header > div.max-w-2xl,
+    body.ui-light:not(.ui-industrial) #unifiedMetalCard,
+    body.ui-light:not(.ui-industrial) #unified3gCard,
+    body.ui-light:not(.ui-industrial) section,
+    body.ui-light:not(.ui-industrial) #themePicker,
+    body.ui-light:not(.ui-industrial) #calcModal > div {
+      background: #ffffff !important;
+      background-image: none !important;
+      border: 1px solid #dbe3ee !important;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+      color: #0f172a !important;
+    }
+    body.ui-light:not(.ui-industrial) #exchangeStatusConsole {
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%) !important;
+      border: 1px solid #cbd5e1 !important;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05) !important;
+    }
+    body.ui-light:not(.ui-industrial) #zsbBrandPill {
+      background: linear-gradient(180deg, #ffffff 0%, #fffdf7 100%) !important;
+      border: 1.5px solid #f59e0b !important;
+      box-shadow: 0 4px 16px rgba(245, 158, 11, 0.18) !important;
+    }
+    body.ui-light:not(.ui-industrial) #zsbBrandPill .zsb-brand-title {
+      color: #b45309 !important;
+    }
+    body.ui-light:not(.ui-industrial) #xauPriceHeroBtn {
+      background: linear-gradient(145deg, #ffffff 0%, #fffbeb 55%, #fef3c7 100%) !important;
+      border: 1.5px solid #f59e0b !important;
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.15) !important;
+    }
+    body.ui-light:not(.ui-industrial) #xagPriceHeroBtn {
+      background: linear-gradient(145deg, #ffffff 0%, #f0f9ff 55%, #e0f2fe 100%) !important;
+      border: 1.5px solid #38bdf8 !important;
+      box-shadow: 0 6px 18px rgba(14, 165, 233, 0.14) !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveStatusPill {
+      background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 100%) !important;
+      border: 1.5px solid #10b981 !important;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.14) !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveSyncStatus {
+      color: #065f46 !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveSyncTime {
+      color: #047857 !important;
+    }
+    body.ui-light:not(.ui-industrial) #auAgRatioBadge {
+      background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%) !important;
+      border: 1.5px solid #f59e0b !important;
+      color: #92400e !important;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.16) !important;
+    }
+    body.ui-light:not(.ui-industrial) #viewTabs {
+      background: #f1f5f9 !important;
+      border: 1px solid #e2e8f0 !important;
+    }
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab {
+      color: #334155 !important;
+      background: transparent !important;
+    }
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab.bg-blue-600,
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab[class*="bg-amber-"],
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab[class*="from-amber-"] {
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+      color: #ffffff !important;
+      border-color: #1d4ed8 !important;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25) !important;
+    }
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab.bg-blue-600 svg,
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab[class*="bg-amber-"] svg,
+    body.ui-light:not(.ui-industrial) #viewTabs .view-tab[class*="from-amber-"] svg {
+      color: #ffffff !important;
+    }
+    body.ui-light:not(.ui-industrial) #exchangeTickerBar {
+      background: linear-gradient(90deg, #fffbeb 0%, #ffffff 50%, #f0f9ff 100%) !important;
+      border-color: #dbeafe !important;
+    }
+    body.ui-light:not(.ui-industrial) #newsTickerBar {
+      background: #f8fafc !important;
+      border-color: #e2e8f0 !important;
+    }
+    body.ui-light:not(.ui-industrial) #cryptoTickerBar {
+      background: linear-gradient(90deg, #ecfeff 0%, #ffffff 50%, #eff6ff 100%) !important;
+      border-color: #bae6fd !important;
+    }
+    body.ui-light:not(.ui-industrial) #ratioPulseCard {
+      background: #ffffff !important;
+      border: 1px solid #c7d2fe !important;
+      border-top: 3px solid #4f46e5 !important;
+      box-shadow: 0 4px 14px rgba(79, 70, 229, 0.08) !important;
+    }
+    body.ui-light:not(.ui-industrial) #cryptoGoldCard {
+      background: #ffffff !important;
+      border: 1px solid #bae6fd !important;
+      border-top: 3px solid #0284c7 !important;
+      box-shadow: 0 4px 14px rgba(2, 132, 199, 0.08) !important;
+    }
+    body.ui-light:not(.ui-industrial) #marketNewsCard {
+      background: #ffffff !important;
+      border: 1px solid #fde68a !important;
+      border-top: 3px solid #d97706 !important;
+      box-shadow: 0 4px 14px rgba(217, 119, 6, 0.08) !important;
+    }
+    body.ui-light:not(.ui-industrial) #fxDrawer input,
+    body.ui-light:not(.ui-industrial) #calcModal input,
+    body.ui-light:not(.ui-industrial) #calcModal select {
+      background: #ffffff !important;
+      border: 1px solid #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+    body.ui-light:not(.ui-industrial) #calcBody > div:first-child {
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%) !important;
+      border: 1px solid #dbe3ee !important;
+    }
+    body.ui-light:not(.ui-industrial) #calcRowsContainer > div {
+      background: #ffffff !important;
+      border: 1px solid #e2e8f0 !important;
+    }
+    body.ui-light:not(.ui-industrial) #pwaInstallBtn {
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%) !important;
+      border: 1.5px solid #f59e0b !important;
+      color: #92400e !important;
+    }
+
+    /* --- 2. DA VINČI + SVETLI (Bright Alabaster/Ivory White + Lapis, Gold, Terracotta, Verdigris) --- */
+    body.ui-light.ui-industrial {
+      background:
+        radial-gradient(circle at 10% 6%, rgba(29, 78, 216, 0.08), transparent 40%),
+        radial-gradient(circle at 90% 10%, rgba(180, 83, 9, 0.10), transparent 38%),
+        linear-gradient(160deg, #faf8f4 0%, #f3ede2 52%, #f7f3eb 100%) !important;
+      color: #1c1917 !important;
+    }
+    body.ui-light.ui-industrial header > div.max-w-2xl,
+    body.ui-light.ui-industrial #exchangeStatusConsole,
+    body.ui-light.ui-industrial #themePicker {
+      background: linear-gradient(180deg, #ffffff 0%, #faf6ee 100%) !important;
+      border: 1.5px solid #1e40af !important;
+      box-shadow: 0 10px 26px rgba(28, 25, 23, 0.09) !important;
+      color: #1c1917 !important;
+    }
+    body.ui-light.ui-industrial #unifiedMetalCard,
+    body.ui-light.ui-industrial section {
+      background: linear-gradient(180deg, #fffdf9 0%, #f8f3e8 100%) !important;
+      border: 1.5px solid #b45309 !important;
+      box-shadow: 0 10px 24px rgba(120, 53, 15, 0.09) !important;
+      color: #1c1917 !important;
+    }
+    body.ui-light.ui-industrial #unified3gCard {
+      background: linear-gradient(180deg, #ffffff 0%, #f5f0e6 100%) !important;
+      border: 1.5px solid #0f766e !important;
+      box-shadow: 0 10px 24px rgba(15, 118, 110, 0.09) !important;
+    }
+    body.ui-light.ui-industrial #zsbBrandPill {
+      background: linear-gradient(180deg, #ffffff 0%, #fffaf0 100%) !important;
+      border: 2px solid #b45309 !important;
+      box-shadow: 0 4px 14px rgba(180, 83, 9, 0.18) !important;
+    }
+    body.ui-light.ui-industrial #zsbBrandPill .zsb-brand-title {
+      color: #78350f !important;
+    }
+    body.ui-light.ui-industrial #xauPriceHeroBtn {
+      background: linear-gradient(145deg, #ffffff 0%, #fffbeb 52%, #fde68a 100%) !important;
+      border: 2px solid #b45309 !important;
+      box-shadow: 0 6px 16px rgba(180, 83, 9, 0.16) !important;
+    }
+    body.ui-light.ui-industrial #xagPriceHeroBtn {
+      background: linear-gradient(145deg, #ffffff 0%, #f0f9ff 52%, #dbeafe 100%) !important;
+      border: 2px solid #1d4ed8 !important;
+      box-shadow: 0 6px 16px rgba(29, 78, 216, 0.14) !important;
+    }
+    body.ui-light.ui-industrial #liveStatusPill {
+      background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 100%) !important;
+      border: 1.5px solid #047857 !important;
+      box-shadow: 0 2px 8px rgba(4, 120, 87, 0.14) !important;
+    }
+    body.ui-light.ui-industrial #liveSyncStatus {
+      color: #064e3b !important;
+    }
+    body.ui-light.ui-industrial #liveSyncTime {
+      color: #047857 !important;
+    }
+    body.ui-light.ui-industrial #auAgRatioBadge {
+      background: linear-gradient(180deg, #ffffff 0%, #fef3c7 100%) !important;
+      border: 1.5px solid #b45309 !important;
+      color: #78350f !important;
+      box-shadow: 0 2px 8px rgba(180, 83, 9, 0.15) !important;
+    }
+    body.ui-light.ui-industrial #viewTabs {
+      background: #f3ede2 !important;
+      border: 1px solid #d6cbb8 !important;
+    }
+    body.ui-light.ui-industrial #viewTabs .view-tab {
+      background: #fffdf8 !important;
+      border: 1px solid #cbbda6 !important;
+      color: #292018 !important;
+    }
+    body.ui-light.ui-industrial #viewTabs .view-tab.bg-blue-600,
+    body.ui-light.ui-industrial #viewTabs .view-tab[class*="bg-amber-"],
+    body.ui-light.ui-industrial #viewTabs .view-tab[class*="from-amber-"] {
+      background: linear-gradient(135deg, #1e40af 0%, #1d4ed8 100%) !important;
+      border-color: #1e3a8a !important;
+      color: #fffdf8 !important;
+      box-shadow: 0 4px 12px rgba(30, 64, 175, 0.25) !important;
+    }
+    body.ui-light.ui-industrial #viewTabs .view-tab.bg-blue-600 svg,
+    body.ui-light.ui-industrial #viewTabs .view-tab[class*="bg-amber-"] svg,
+    body.ui-light.ui-industrial #viewTabs .view-tab[class*="from-amber-"] svg {
+      color: #fffdf8 !important;
+    }
+    body.ui-light.ui-industrial #exchangeTickerBar {
+      background: linear-gradient(90deg, #fffbeb 0%, #ffffff 50%, #eff6ff 100%) !important;
+      border-color: #d6c5ab !important;
+    }
+    body.ui-light.ui-industrial #newsTickerBar {
+      background: #fffdf9 !important;
+      border-color: #d6c5ab !important;
+    }
+    body.ui-light.ui-industrial #cryptoTickerBar {
+      background: linear-gradient(90deg, #f0fdfa 0%, #ffffff 50%, #eff6ff 100%) !important;
+      border-color: #99f6e4 !important;
+    }
+    body.ui-light.ui-industrial #ratioPulseCard {
+      background: #fffdf9 !important;
+      border: 1px solid #93c5fd !important;
+      border-top: 3px solid #1e40af !important;
+      box-shadow: 0 4px 12px rgba(30, 64, 175, 0.08) !important;
+    }
+    body.ui-light.ui-industrial #cryptoGoldCard {
+      background: #fffdf9 !important;
+      border: 1px solid #99f6e4 !important;
+      border-top: 3px solid #0f766e !important;
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.08) !important;
+    }
+    body.ui-light.ui-industrial #marketNewsCard {
+      background: #fffdf9 !important;
+      border: 1px solid #fdba74 !important;
+      border-top: 3px solid #c2410c !important;
+      box-shadow: 0 4px 12px rgba(194, 65, 12, 0.08) !important;
+    }
+    body.ui-light.ui-industrial #calcModal > div {
+      background: linear-gradient(180deg, #ffffff 0%, #f6f0e4 100%) !important;
+      border: 2px solid #9a3412 !important;
+      box-shadow: 0 20px 50px rgba(28, 25, 23, 0.24) !important;
+    }
+    body.ui-light.ui-industrial #calcBody > div:first-child,
+    body.ui-light.ui-industrial #calcRowsContainer > div {
+      background: #ffffff !important;
+      border: 1px solid #d6c5ab !important;
+    }
+    body.ui-light.ui-industrial #calcModal input,
+    body.ui-light.ui-industrial #calcModal select,
+    body.ui-light.ui-industrial #fxDrawer input {
+      background: #ffffff !important;
+      border: 1.5px solid #b0895c !important;
+      color: #1c1917 !important;
+    }
+    body.ui-light.ui-industrial #pwaInstallBtn {
+      background: linear-gradient(135deg, #ffffff 0%, #fef3c7 100%) !important;
+      border: 1.5px solid #b45309 !important;
+      color: #78350f !important;
+    }
+    body.ui-light.ui-industrial #quarterlyNoteBtn {
+      background: linear-gradient(135deg, #ffffff 0%, #ccfbf1 100%) !important;
+      border: 1.5px solid #0f766e !important;
+      color: #115e59 !important;
+    }
+
+    /* v114: Harmonized Light-Mode Palettes (matched to user screenshots) */
+    /* Klasičan + Svetli: softer emerald & sky accents instead of harsh neon */
+    body.ui-light:not(.ui-industrial) #liveStatusPill {
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%) !important;
+      border: 1.5px solid #10b981 !important;
+      box-shadow: 0 1px 3px rgba(5, 150, 105, 0.14) !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveSyncStatus {
+      color: #065f46 !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveSyncTime {
+      color: #047857 !important;
+    }
+    body.ui-light:not(.ui-industrial) #cryptoTickerBar {
+      background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 50%, #f0f9ff 100%) !important;
+      border-color: #7dd3fc !important;
+    }
+    body.ui-light:not(.ui-industrial) #btnRefreshLive {
+      background: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+      color: #0f766e !important;
+    }
+
+    /* Da Vinči + Svetli: eliminate icy-blue & neon-mint clashes inside warm parchment cards */
+    body.ui-light.ui-industrial #liveStatusPill {
+      background: linear-gradient(135deg, #e1ede7 0%, #cde0d8 100%) !important;
+      border: 1.5px solid #0f766e !important;
+      box-shadow: 0 1px 3px rgba(28, 25, 23, 0.12) !important;
+      height: 2.75rem !important;
+      overflow: hidden !important;
+    }
+    body.ui-light.ui-industrial #liveSyncStatus {
+      color: #115e59 !important;
+    }
+    body.ui-light.ui-industrial #liveSyncTime {
+      color: #0f766e !important;
+    }
+    body.ui-light.ui-industrial #btnRefreshLive {
+      background: #ebe4d6 !important;
+      border-color: #8b7b63 !important;
+      color: #0f766e !important;
+    }
+    body.ui-light.ui-industrial #cryptoTickerBar,
+    body.ui-light.ui-industrial #exchangeTickerBar {
+      background: #e9e1d2 !important;
+      background-image: none !important;
+      border-color: #a1927a !important;
+    }
+    body.ui-light.ui-industrial #unifiedMetalCard input,
+    body.ui-light.ui-industrial #xauCurrent,
+    body.ui-light.ui-industrial #xauPrev,
+    body.ui-light.ui-industrial #xagCurrent,
+    body.ui-light.ui-industrial #xagPrev {
+      background: #f4efe4 !important;
+      border-color: #9c8c72 !important;
+      color: #1c1917 !important;
+    }
+    body.ui-light.ui-industrial #unifiedMetalCard [class*="bg-sky-"],
+    body.ui-light.ui-industrial #unifiedMetalCard [class*="bg-blue-"],
+    body.ui-light.ui-industrial #unifiedMetalCard [class*="border-sky-"],
+    body.ui-light.ui-industrial #unifiedMetalCard [class*="border-blue-"] {
+      background: #e9e1d2 !important;
+      border-color: #9c8c72 !important;
+    }
+    body.ui-light.ui-industrial #unifiedMetalCard .unit-toggle-group,
+    body.ui-light.ui-industrial #xauUnitWrap,
+    body.ui-light.ui-industrial #xagUnitWrap {
+      background: #e5dccb !important;
+      border-color: #8b7b63 !important;
+    }
+
+    /* === v114 VISUAL POLISH: KLASIČNA SVETLA & DA VINČI SVETLA === */
+
+    /* 1. KLASIČNA SVETLA (clean slate-white, refined accents, zero harsh neon) */
+    body.ui-light:not(.ui-industrial) {
+      background: linear-gradient(160deg, #e8edf4 0%, #f1f5f9 50%, #e2e8f0 100%) !important;
+    }
+    body.ui-light:not(.ui-industrial) header > div.max-w-2xl {
+      background: #f8fafc !important;
+      border: 1px solid #cbd5e1 !important;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08) !important;
+    }
+    body.ui-light:not(.ui-industrial) #exchangeStatusConsole {
+      background: #ffffff !important;
+      border: 1px solid #cbd5e1 !important;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06) !important;
+    }
+    body.ui-light:not(.ui-industrial) #exchangeStatusConsole > div.grid {
+      background: #f8fafc !important;
+    }
+    body.ui-light:not(.ui-industrial) #exchangeTickerBar,
+    body.ui-light:not(.ui-industrial) #alarmTickerWrap {
+      background: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+    }
+    body.ui-light:not(.ui-industrial) #newsTickerBar {
+      background: #fffbeb !important;
+      border-color: #fde68a !important;
+    }
+    body.ui-light:not(.ui-industrial) #cryptoTickerBar {
+      background: #f0f9ff !important;
+      border-color: #bae6fd !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveStatusPill {
+      background: linear-gradient(180deg, #ecfdf5 0%, #d1fae5 100%) !important;
+      border: 1.5px solid #059669 !important;
+      box-shadow: 0 1px 3px rgba(5, 150, 105, 0.14) !important;
+      height: 2.75rem !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveSyncStatus {
+      color: #065f46 !important;
+    }
+    body.ui-light:not(.ui-industrial) #liveSyncTime {
+      color: #047857 !important;
+    }
+    body.ui-light:not(.ui-industrial) #auAgRatioBadge {
+      height: 2.75rem !important;
+      background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%) !important;
+      border: 1.5px solid #d97706 !important;
+      color: #92400e !important;
+    }
+    body.ui-light:not(.ui-industrial) #btnRefreshLive {
+      background: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+      color: #0f766e !important;
+    }
+    body.ui-light:not(.ui-industrial) #xauCurrent,
+    body.ui-light:not(.ui-industrial) #xauPrev,
+    body.ui-light:not(.ui-industrial) #xagCurrent,
+    body.ui-light:not(.ui-industrial) #xagPrev,
+    body.ui-light:not(.ui-industrial) #unifiedMetalCard input[type="number"] {
+      background: #f8fafc !important;
+      border: 1px solid #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+    body.ui-light:not(.ui-industrial) #unifiedMetalCard .bg-slate-900\/70,
+    body.ui-light:not(.ui-industrial) #unifiedMetalCard .bg-slate-950\/50 {
+      background: #f8fafc !important;
+      border-color: #e2e8f0 !important;
+    }
+    body.ui-light:not(.ui-industrial) #calcBody > div:first-child > div:nth-child(2) > div > div:nth-child(1),
+    body.ui-light:not(.ui-industrial) #calcBody > div:first-child > div:nth-child(2) > div > div:nth-child(2) {
+      background: #f8fafc !important;
+      border-color: #cbd5e1 !important;
+    }
+    body.ui-light:not(.ui-industrial) #calcPnLBox {
+      background: #ffffff !important;
+      border-color: #cbd5e1 !important;
+    }
+
+    /* 2. DA VINČI SVETLA (warm parchment, bronze & verdigris — zero icy blue!) */
+    body.ui-light.ui-industrial {
+      background: linear-gradient(155deg, #d7cebd 0%, #e5decb 50%, #cfc5b2 100%) !important;
+      color: #1c1917 !important;
+    }
+    body.ui-light.ui-industrial header > div.max-w-2xl {
+      background: linear-gradient(180deg, #efe8da 0%, #e4dbc8 100%) !important;
+      border: 1.5px solid #8c7656 !important;
+      box-shadow: 0 8px 24px rgba(42, 30, 14, 0.14) !important;
+    }
+    body.ui-light.ui-industrial #exchangeStatusConsole {
+      background: #f3ede0 !important;
+      border: 1.5px solid #8c7656 !important;
+      box-shadow: 0 4px 14px rgba(42, 30, 14, 0.10) !important;
+    }
+    body.ui-light.ui-industrial #exchangeStatusConsole > div.grid {
+      background: #ede5d5 !important;
+    }
+    body.ui-light.ui-industrial #exchangeTickerBar,
+    body.ui-light.ui-industrial #alarmTickerWrap,
+    body.ui-light.ui-industrial #cryptoTickerBar {
+      background: #e6dcc8 !important;
+      border-color: #b4a287 !important;
+    }
+    body.ui-light.ui-industrial #newsTickerBar {
+      background: #efe3c6 !important;
+      border-color: #bfa167 !important;
+    }
+    body.ui-light.ui-industrial #liveStatusPill {
+      position: relative !important;
+      height: 2.75rem !important;
+      overflow: hidden !important;
+      border-radius: 0.25rem !important;
+      background: linear-gradient(180deg, #ddebe3 0%, #c8dfd2 100%) !important;
+      border: 1.5px solid #0f766e !important;
+      box-shadow: 0 1px 3px rgba(28, 25, 23, 0.12) !important;
+      padding-left: 0.75rem !important;
+      padding-right: 0.625rem !important;
+      gap: 0.625rem !important;
+      justify-content: flex-start !important;
+    }
+    body.ui-light.ui-industrial #liveSyncStatus {
+      color: #134e4a !important;
+      letter-spacing: 0.01em !important;
+      line-height: 1.1 !important;
+    }
+    body.ui-light.ui-industrial #liveSyncTime {
+      color: #0f766e !important;
+      line-height: 1.05 !important;
+    }
+    body.ui-light.ui-industrial #auAgRatioBadge {
+      height: 2.75rem !important;
+      border-radius: 0.25rem !important;
+      background: linear-gradient(180deg, #fbf3df 0%, #f1dfb8 100%) !important;
+      border: 1.5px solid #9a6b24 !important;
+      color: #6b4510 !important;
+    }
+    body.ui-light.ui-industrial #btnRefreshLive {
+      background: #e9e0cf !important;
+      border-color: #a6957c !important;
+      color: #0f766e !important;
+    }
+    body.ui-light.ui-industrial #btnNotify {
+      background: #e9e0cf !important;
+      border-color: #a6957c !important;
+      color: #6b4510 !important;
+    }
+    body.ui-light.ui-industrial #btnNotify[class*="bg-amber-400/15"] {
+      background: linear-gradient(135deg, #f3d27a 0%, #d4a238 100%) !important;
+      border-color: #9a6b24 !important;
+      color: #3d2807 !important;
+    }
+    /* Replace icy light-blue inputs & metric boxes inside Gold/Silver card with warm ivory/parchment */
+    body.ui-light.ui-industrial #unifiedMetalCard input,
+    body.ui-light.ui-industrial #xauCurrent,
+    body.ui-light.ui-industrial #xauPrev,
+    body.ui-light.ui-industrial #xagCurrent,
+    body.ui-light.ui-industrial #xagPrev {
+      background: #f5efe3 !important;
+      border: 1.5px solid #b4a287 !important;
+      color: #1c1917 !important;
+    }
+    body.ui-light.ui-industrial #unifiedMetalCard [class*="border-blue-"],
+    body.ui-light.ui-industrial #unifiedMetalCard [class*="bg-blue-"],
+    body.ui-light.ui-industrial #unifiedMetalCard [class*="bg-sky-"] {
+      background: #ece3d2 !important;
+      border-color: #b4a287 !important;
+      color: #1c1917 !important;
+    }
+
+    /* Restore exact Portfolio Cena/Price button colors in Classic Light & Da Vinci Light */
+    body.ui-light:not(.ui-industrial) #calcSpotXauUnitBtn {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+      border: 1.5px solid #b45309 !important;
+      color: #ffffff !important;
+      box-shadow: 0 3px 10px rgba(217, 119, 6, 0.28) !important;
+    }
+    body.ui-light:not(.ui-industrial) #calcSpotXauUnitBtn:hover {
+      background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%) !important;
+    }
+    body.ui-light:not(.ui-industrial) #calcSpotXagUnitBtn {
+      background: linear-gradient(135deg, #475569 0%, #334155 100%) !important;
+      border: 1.5px solid #1e293b !important;
+      color: #ffffff !important;
+      box-shadow: 0 3px 10px rgba(30, 41, 59, 0.24) !important;
+    }
+    body.ui-light:not(.ui-industrial) #calcSpotXagUnitBtn:hover {
+      background: linear-gradient(135deg, #64748b 0%, #334155 100%) !important;
+    }
+    body.ui-light.ui-industrial #calcSpotXauUnitBtn {
+      background: linear-gradient(135deg, #b45309 0%, #92400e 100%) !important;
+      border: 1.5px solid #78350f !important;
+      border-radius: 4px !important;
+      color: #fffbeb !important;
+      box-shadow: 0 2px 6px rgba(120, 53, 15, 0.22) !important;
+    }
+    body.ui-light.ui-industrial #calcSpotXagUnitBtn {
+      background: linear-gradient(135deg, #334e68 0%, #1e3a5f 100%) !important;
+      border: 1.5px solid #102a43 !important;
+      border-radius: 4px !important;
+      color: #f0f4f8 !important;
+      box-shadow: 0 2px 6px rgba(16, 42, 67, 0.24) !important;
+    }
+
+    /* Alarm bell icon gold in Light variants only (Classic Light & Da Vinči Light) */
+    body.ui-light #btnNotify svg {
+      color: #d97706 !important;
+      fill: currentColor !important;
+    }
+    body.ui-light.ui-industrial #btnNotify svg {
+      color: #b45309 !important;
+      fill: currentColor !important;
+    }
+    body.ui-light #btnNotify[class*="bg-amber-400/15"] svg {
+      color: #92400e !important;
+      fill: currentColor !important;
+    }
   </style>
 </head>
 <body id="appBody" class="text-slate-100 min-h-screen pb-10 transition-colors duration-300" style="background: linear-gradient(135deg, #06283d 0%, #0d4a6b 50%, #041b29 100%);">
@@ -2457,17 +3280,20 @@
             </div>
             <!-- 3. Simetrični srednji red: Uživo status (levo, odvojeno) | Puls dugme (desno) -->
             <div class="w-full px-3 py-2.5 grid grid-cols-2 items-center gap-2.5">
-              <div id="liveStatusPill" class="w-full h-9 inline-flex items-center justify-center gap-2 px-2.5 rounded-xl bg-emerald-500/10 border border-emerald-400/45 shadow-sm min-w-0 select-none">
+              <div id="liveStatusPill" class="w-full h-12 inline-flex items-center justify-start gap-2.5 pl-3 pr-2.5 rounded-xl bg-emerald-500/10 border border-emerald-400/45 shadow-sm min-w-0 select-none">
                 <span class="relative flex h-2.5 w-2.5 shrink-0">
                   <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                   <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.85)]"></span>
                 </span>
-                <span id="liveSyncStatus" class="text-[11px] font-bold tracking-wide text-emerald-200 tabular-nums truncate">Povezivanje...</span>
+                <span class="inline-flex flex-col items-start justify-center min-w-0 leading-none gap-[2px] text-left">
+                  <span id="liveSyncStatus" class="text-[11px] font-bold tracking-wide text-emerald-200 truncate">Povezivanje...</span>
+                  <span id="liveSyncTime" class="text-[14px] font-extrabold text-emerald-300 tabular-nums leading-none mt-0.5 hidden"></span>
+                </span>
                 <span id="saveIndicator" class="text-[11px] text-emerald-400 font-bold opacity-0 transition-opacity shrink-0">✓</span>
               </div>
               <button id="autoRefreshInfoBtn" type="button" aria-expanded="false" title="Dodirni za puls i vesti"
                 class="group w-full flex items-center justify-center cursor-pointer focus:outline-none">
-                <span id="auAgRatioBadge" class="w-full h-9 relative inline-flex items-center justify-center gap-1.5 px-2.5 rounded-xl bg-gradient-to-b from-slate-800/95 via-slate-900/95 to-slate-950 border border-amber-400/65 text-[11px] font-extrabold tracking-wider text-amber-200 uppercase shadow-sm group-hover:border-amber-300/80 group-active:translate-y-[1px] transition-transform duration-150">
+                <span id="auAgRatioBadge" class="w-full h-12 relative inline-flex items-center justify-center gap-1.5 px-2.5 rounded-xl bg-gradient-to-b from-slate-800/95 via-slate-900/95 to-slate-950 border border-amber-400/65 text-[11px] font-extrabold tracking-wider text-amber-200 uppercase shadow-sm group-hover:border-amber-300/80 group-active:translate-y-[1px] transition-transform duration-150">
                   <svg class="w-3.5 h-3.5 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                     <path d="M3 12h3.5l2.2-6 4 12 2.5-6H21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
@@ -2608,17 +3434,31 @@
 
             <div id="fxDrawer" class="grid-drawer">
               <div class="grid-drawer-inner">
-                <div class="grid grid-cols-1 gap-2.5 pt-2.5">
-                <div>
-                  <div class="flex flex-wrap items-center justify-between gap-1 mb-1">
-                    <label for="eurUsd" class="text-[13px] text-slate-400">EUR / USD</label>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2.5">
+                <div class="min-w-0">
+                  <div class="flex items-center justify-between gap-1 mb-1">
+                    <label for="eurUsd" class="text-[13px] text-slate-400 whitespace-nowrap">EUR / USD</label>
                     <span id="fxTrendEurUsd" class="text-[12px] font-bold text-slate-400 tabular-nums">•</span>
                   </div>
                   <input id="eurUsd" type="number" step="0.001" min="0.1" value="1.084" readonly tabindex="-1"
                     class="w-full bg-[#041029]/80 border border-slate-700/80 rounded-lg px-2.5 py-1.5 text-white text-xs font-semibold tabular-nums" />
                 </div>
-                <input id="usdRsd" type="hidden" value="107.95" />
-                <input id="eurRsd" type="hidden" value="117.02" />
+                <div class="min-w-0">
+                  <div class="flex items-center justify-between gap-1 mb-1">
+                    <label for="eurRsd" class="text-[12px] text-slate-400 whitespace-nowrap">RSD / EUR</label>
+                    <span id="fxTrendEurRsd" class="text-[11px] font-bold text-slate-400 tabular-nums">•</span>
+                  </div>
+                  <input id="eurRsd" type="number" step="0.01" min="1" value="117.02" readonly tabindex="-1"
+                    class="w-full bg-[#041029]/80 border border-slate-700/80 rounded-lg px-2.5 py-1.5 text-white text-xs font-semibold tabular-nums" />
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center justify-between gap-1 mb-1">
+                    <label for="usdRsd" class="text-[12px] text-slate-400 whitespace-nowrap">RSD / USD</label>
+                    <span id="fxTrendUsdRsd" class="text-[11px] font-bold text-slate-400 tabular-nums">•</span>
+                  </div>
+                  <input id="usdRsd" type="number" step="0.01" min="1" value="107.95" readonly tabindex="-1"
+                    class="w-full bg-[#041029]/80 border border-slate-700/80 rounded-lg px-2.5 py-1.5 text-white text-xs font-semibold tabular-nums" />
+                </div>
               </div>
               </div>
             </div>
@@ -2732,13 +3572,13 @@
 
           <div class="bg-[#041029]/80 rounded-2xl p-3.5 space-y-3 border border-blue-800/60 tabular-nums">
             <div class="grid grid-cols-2 gap-2.5 text-center">
-              <div class="bg-slate-900/75 border border-blue-900/50 rounded-xl px-2.5 py-2.5">
-                <div class="text-[12px] text-slate-400 font-medium">Dnevna promena</div>
-                <div id="xauDailyChange" class="text-base font-bold mt-1">—</div>
+              <div class="bg-slate-900/75 border border-blue-900/50 rounded-xl px-2 py-2.5 min-w-0 flex flex-col items-center justify-between h-full">
+                <div class="text-[11px] sm:text-[12px] text-slate-400 font-medium leading-tight whitespace-nowrap min-h-[1rem] flex items-center justify-center">Dnevna promena</div>
+                <div id="xauDailyChange" class="text-base font-bold mt-1.5 leading-none tabular-nums">—</div>
               </div>
-              <div class="bg-slate-900/75 border border-blue-900/50 rounded-xl px-2.5 py-2.5">
-                <div class="text-[12px] text-slate-400 font-medium">Nedeljna promena</div>
-                <div id="xauWeeklyChange" class="text-base font-bold mt-1">—</div>
+              <div class="bg-slate-900/75 border border-blue-900/50 rounded-xl px-2 py-2.5 min-w-0 flex flex-col items-center justify-between h-full">
+                <div class="text-[11px] sm:text-[12px] text-slate-400 font-medium leading-tight whitespace-nowrap min-h-[1rem] flex items-center justify-center">Nedeljna promena</div>
+                <div id="xauWeeklyChange" class="text-base font-bold mt-1.5 leading-none tabular-nums">—</div>
               </div>
             </div>
           </div>
@@ -2825,13 +3665,13 @@
 
           <div class="bg-[#041029]/80 rounded-2xl p-3.5 space-y-3 border border-blue-800/60 tabular-nums">
             <div class="grid grid-cols-2 gap-2.5 text-center">
-              <div class="bg-slate-900/75 border border-blue-900/50 rounded-xl px-2.5 py-2.5">
-                <div class="text-[12px] text-slate-400 font-medium">Dnevna promena</div>
-                <div id="xagDailyChange" class="text-base font-bold mt-1">—</div>
+              <div class="bg-slate-900/75 border border-blue-900/50 rounded-xl px-2 py-2.5 min-w-0 flex flex-col items-center justify-between h-full">
+                <div class="text-[11px] sm:text-[12px] text-slate-400 font-medium leading-tight whitespace-nowrap min-h-[1rem] flex items-center justify-center">Dnevna promena</div>
+                <div id="xagDailyChange" class="text-base font-bold mt-1.5 leading-none tabular-nums">—</div>
               </div>
-              <div class="bg-slate-900/75 border border-blue-900/50 rounded-xl px-2.5 py-2.5">
-                <div class="text-[12px] text-slate-400 font-medium">Nedeljna promena</div>
-                <div id="xagWeeklyChange" class="text-base font-bold mt-1">—</div>
+              <div class="bg-slate-900/75 border border-blue-900/50 rounded-xl px-2 py-2.5 min-w-0 flex flex-col items-center justify-between h-full">
+                <div class="text-[11px] sm:text-[12px] text-slate-400 font-medium leading-tight whitespace-nowrap min-h-[1rem] flex items-center justify-center">Nedeljna promena</div>
+                <div id="xagWeeklyChange" class="text-base font-bold mt-1.5 leading-none tabular-nums">—</div>
               </div>
             </div>
           </div>
@@ -3666,7 +4506,7 @@
       });
       const nowHH = String(now.getHours()).padStart(2, '0');
       const nowMM = String(now.getMinutes()).padStart(2, '0');
-      labels.push(`Sad (${nowHH}:${nowMM})`);
+      labels.push('Sad');
       return labels;
     }
 
@@ -3840,7 +4680,7 @@
       const pad = (n) => String(n).padStart(2, '0');
       const nowD = new Date(now);
       const curHourKey = `${nowD.getFullYear()}-${pad(nowD.getMonth() + 1)}-${pad(nowD.getDate())}T${pad(nowD.getHours())}:00`;
-      const nowLabel = `Sad (${pad(nowD.getHours())}:${pad(nowD.getMinutes())})`;
+      const nowLabel = 'Sad';
 
       if (rangeKey === '1d') {
         const cutoff = now - 28 * 3600 * 1000;
@@ -4026,7 +4866,18 @@
               }
             },
             scales: {
-              x: { ticks: { color: '#94a3b8', font: { size: 11 }, autoSkip: true, maxTicksLimit: 5 }, grid: { color: 'rgba(148,163,184,0.08)' } },
+              x: {
+                ticks: {
+                  color: '#94a3b8',
+                  font: { size: 10 },
+                  autoSkip: true,
+                  maxTicksLimit: 5,
+                  maxRotation: 50,
+                  minRotation: 0,
+                  padding: 4
+                },
+                grid: { color: 'rgba(148,163,184,0.08)' }
+              },
               y: {
                 ticks: {
                   color: '#94a3b8',
@@ -4142,7 +4993,18 @@
               }
             },
             scales: {
-              x: { ticks: { color: '#94a3b8', font: { size: 11 }, autoSkip: true, maxTicksLimit: 5 }, grid: { color: 'rgba(148,163,184,0.08)' } },
+              x: {
+                ticks: {
+                  color: '#94a3b8',
+                  font: { size: 10 },
+                  autoSkip: true,
+                  maxTicksLimit: 5,
+                  maxRotation: 50,
+                  minRotation: 0,
+                  padding: 4
+                },
+                grid: { color: 'rgba(148,163,184,0.08)' }
+              },
               y: {
                 ticks: {
                   color: '#94a3b8',
@@ -5647,7 +6509,7 @@
       const iconEl = document.getElementById('refreshIcon');
       if (iconEl) iconEl.classList.add('animate-spin');
       if (statusEl) {
-        statusEl.textContent = 'Osvežavanje...';
+        statusEl.textContent = 'Osvežavanje...'; const _lt0 = document.getElementById('liveSyncTime'); if (_lt0) _lt0.classList.add('hidden');
         statusEl.className = 'text-xs font-semibold text-amber-300 tabular-nums';
       }
       const fetchWithTimeout = async (url, ms = 5000) => {
@@ -5798,16 +6660,16 @@
         } catch (e) { console.error(e); }
         if (statusEl) {
           if (usedPodaciFallback) {
-            statusEl.textContent = podaciUpdatedLabel ? `Sinhronizovano · ${podaciUpdatedLabel}` : 'Sinhronizovano · GitHub';
+            statusEl.textContent = 'Sinhronizovano'; const _lt1 = document.getElementById('liveSyncTime'); if (_lt1) { _lt1.textContent = podaciUpdatedLabel || 'GitHub'; _lt1.classList.remove('hidden'); }
           } else {
             const nowStr = new Date().toLocaleTimeString('sr-RS', { hour: '2-digit', minute: '2-digit' });
-            statusEl.textContent = `Uživo · ${nowStr}`;
+            statusEl.textContent = 'Uživo'; const _lt2 = document.getElementById('liveSyncTime'); if (_lt2) { _lt2.textContent = nowStr; _lt2.classList.remove('hidden'); }
           }
           statusEl.className = 'text-xs font-semibold text-emerald-300 tabular-nums';
         }
       } catch (err) {
         if (statusEl) {
-          statusEl.textContent = 'Offline / sačuvane cene';
+          statusEl.textContent = 'Offline'; const _lt3 = document.getElementById('liveSyncTime'); if (_lt3) { _lt3.textContent = 'sačuvane cene'; _lt3.classList.remove('hidden'); }
           statusEl.className = 'text-xs font-semibold text-slate-400 tabular-nums';
         }
       } finally {

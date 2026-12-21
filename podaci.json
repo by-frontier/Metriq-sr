@@ -1,28 +1,28 @@
 {
-  "updated": "21.12.2026 16:45",
+  "updated": "21.12.2026 17:43",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 69494,
-        "buy": 64054,
+        "sell": 69630,
+        "buy": 64166,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 69655,
-        "buy": 64715,
+        "sell": 69753,
+        "buy": 64807,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 69933,
-        "buy": 66453,
+        "sell": 70101,
+        "buy": 66610,
         "stale": false,
         "unavailable": false
       },
@@ -40,24 +40,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 134901,
-        "buy": 128109,
+        "sell": 135173,
+        "buy": 128332,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 136106,
-        "buy": 128149,
+        "sell": 136298,
+        "buy": 128331,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 136283,
-        "buy": 130221,
+        "sell": 136611,
+        "buy": 130529,
         "stale": false,
         "unavailable": false
       },
@@ -75,24 +75,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 415386,
-        "buy": 398463,
+        "sell": 416233,
+        "buy": 399158,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 418115,
-        "buy": 397791,
+        "sell": 418704,
+        "buy": 398356,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 402240,
-        "buy": 402240,
+        "sell": 403193,
+        "buy": 403193,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6860,
-        "buy": 4630,
+        "sell": 6872,
+        "buy": 4641,
         "stale": false,
         "unavailable": false
       },
@@ -127,8 +127,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 6881,
-        "buy": 4944,
+        "sell": 6906,
+        "buy": 4963,
         "stale": false,
         "unavailable": false
       },
@@ -167,8 +167,8 @@
     }
   },
   "spot": {
-    "xau": 3622.38,
-    "xag": 42.03,
+    "xau": 3626.45,
+    "xag": 42.17,
     "eurUsd": 1.0683,
     "eurRsd": 117.74,
     "usdRsd": 110.21
@@ -179,6 +179,12 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
       "time": "15:01"
+    },
+    {
+      "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
+      "time": "05:28"
     },
     {
       "title": "World’s Largest Gold Mine Set to Grow Even Bigger",
@@ -203,12 +209,6 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
       "time": "16:29"
-    },
-    {
-      "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNek5lMnlrZ2M3YkY4VFprVTlWSFZVVFhIZTBrbDlOTHB1a3JCX2xMZWZRblZybXBXR0U4RWFVb0hyZlduUl9vX0ZrU19DempZTkpKZ0t1cjFNUHNLV1BvZFBvaEVKUlg0cEZiNThSV3YtWW5mTm5MYkdKN05XRGdYUkdFMDhvVGZ3bzdGVDNGeW1sU2JrRmptNFJfOVVySm45Q2NlQjF3QmJLNGNtUFAtcWV4VzY?oc=5",
-      "time": "05:00"
     }
   ],
   "history": {
@@ -467,6 +467,11 @@
         "ts": "2026-12-21T16:00",
         "xau": 3622.38,
         "xag": 42.03
+      },
+      {
+        "ts": "2026-12-21T17:00",
+        "xau": 3626.45,
+        "xag": 42.17
       }
     ],
     "daily": [
@@ -487,8 +492,8 @@
       },
       {
         "date": "2026-12-21",
-        "xau": 3622.38,
-        "xag": 42.03
+        "xau": 3626.45,
+        "xag": 42.17
       }
     ]
   }

@@ -3151,6 +3151,28 @@
       color: #92400e !important;
       fill: currentColor !important;
     }
+
+    /* Prevent horizontal bounce & white flash on fast mobile swipe across all 4 modes */
+    html, body {
+      overflow-x: clip !important;
+      overscroll-behavior-x: none !important;
+      max-width: 100% !important;
+    }
+    html {
+      background-color: #041b29;
+    }
+    html:has(body.ui-industrial) {
+      background-color: #1f1710;
+    }
+    html:has(body.ui-light) {
+      background-color: #d8e1ec;
+    }
+    html:has(body.ui-light.ui-industrial) {
+      background-color: #c6bcab;
+    }
+    body {
+      overscroll-behavior-y: contain;
+    }
   </style>
 </head>
 <body id="appBody" class="text-slate-100 min-h-screen pb-10 transition-colors duration-300" style="background: linear-gradient(135deg, #06283d 0%, #0d4a6b 50%, #041b29 100%);">

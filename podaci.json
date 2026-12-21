@@ -1,28 +1,28 @@
 {
-  "updated": "21.12.2026 14:57",
+  "updated": "21.12.2026 15:51",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 69581,
-        "buy": 64102,
+        "sell": 69633,
+        "buy": 64179,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 69765,
-        "buy": 64817,
+        "sell": 69808,
+        "buy": 64857,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 70062,
-        "buy": 66570,
+        "sell": 69951,
+        "buy": 66466,
         "stale": false,
         "unavailable": false
       },
@@ -40,24 +40,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 135075,
-        "buy": 128203,
+        "sell": 135178,
+        "buy": 128359,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 136291,
-        "buy": 128324,
+        "sell": 136404,
+        "buy": 128430,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 136536,
-        "buy": 130451,
+        "sell": 136319,
+        "buy": 130247,
         "stale": false,
         "unavailable": false
       },
@@ -75,24 +75,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 415927,
-        "buy": 398758,
+        "sell": 416250,
+        "buy": 399240,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 418684,
-        "buy": 398333,
+        "sell": 419031,
+        "buy": 398663,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 402952,
-        "buy": 402952,
+        "sell": 402322,
+        "buy": 402322,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6905,
-        "buy": 4668,
+        "sell": 6869,
+        "buy": 4638,
         "stale": false,
         "unavailable": false
       },
@@ -127,8 +127,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 6958,
-        "buy": 4997,
+        "sell": 6901,
+        "buy": 4959,
         "stale": false,
         "unavailable": false
       },
@@ -167,48 +167,48 @@
     }
   },
   "spot": {
-    "xau": 3628.08,
-    "xag": 42.48,
+    "xau": 3629.89,
+    "xag": 42.14,
     "eurUsd": 1.0683,
     "eurRsd": 117.74,
     "usdRsd": 110.21
   },
   "news": [
     {
-      "title": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkVJMjF1YTVoeUN0VkRRdUlMYkhjWXlEYXpndEd6NHgyZFQtNzUxSVJsRTdfem1qV1laSTZZTGJxc19xdEowdFY5VjJENVdMdTZkSU9BbEFTMUk4Qm1oNFh5bmRNUzl3dEZ5S1RzenY2UUhYSl9SRG5oSlBtdmJSZTFCRGZTMVRWNm02d21DaUFvS19HUUNaTFBBNFU4NU1tbTM0MHVsY0k0V0d0ekFqbWM3WnVvamQz?oc=5",
-      "time": "19:32"
+      "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
+      "time": "09:59"
     },
     {
-      "title": "Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfectly balanced with PCE on deck",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM0FhS0V4cG5KdnBVMUxtVUtIaTFIbUg0YzE3LV9pVHdOMWttZnpuUm0tSHRDY05mR1c0bVZHMnROT3VRNGU1SHhka0xBYTR1Zl9SVGhsSWdoZjBKTGtRdnU1MnduM1FqN3YzSUk2SWViTERoWHF5azRNbks5djRVZ3pQR1d5ZUVMRTZsenhhYU1wRlBvb3J4NFhPSVVObnFfX3pEM0hOR3NsNkM3WFNlc2hOSTM?oc=5",
-      "time": "22:32"
+      "title": "World’s Largest Gold Mine Set to Grow Even Bigger",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0Y0T1pyYnVnVC1QWGh6ZTAyNUh3OE1fbFp0VnFKMVdrdi1WQWdkNjF0WF9ueGhVOVhUb2Npa2xGRE1Gd2RmOUxWalV6cVV0azJnVmZucUdIYmcwS0d1UDE4TGZCRUh2a0hxVmZxQlNRWVpDYlNmbzRFT2k1MFFYUXF0YzBWN3JVcVRZRk84Q3Y1ajZrSW1uZjdBMU51RGp5RUpSSDJtNEcxQU1lWGw1ZUU5M1kxZw?oc=5",
+      "time": "05:00"
     },
     {
-      "title": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5",
-      "time": "22:36"
+      "title": "‘Give Back the Gold!’ Milei Under Pressure After Argentina Sends Bars to UK",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1hRTXlLTjQzSC1uM25ITTIzWHhHWjdodWNmbk5aUzk2ZTRPRHFXV3RBczdaamlJQlczU1RRX0o2LThGd0dUa2FtNHBCMU9HaWJEWmY0NnV1SGxrQUEyY3VnbHNlRXBnZm5fcnR6LVVNTHF3YkExVW9aWFNoM1dPN1JNdG1QUGlQcXhpREF1V1k3WktfTEMwZDcwTjhaNS0yaXppY0Z1WDAyR29PaGhYR3hyUQ?oc=5",
+      "time": "17:36"
     },
     {
-      "title": "Gold could return to $5,000 in 2027 as pent-up demand is unleashed – EverBank’s Gaffney",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXpDU2NweGM2T1Itc19TWmRjOXdzM0lPQ2t0a0d1TnRfNXVkeXNfU1JqMWJJUFZST09hQjByZnZveDFHOW85RHVUQ2k0UVFaS21McndyNWVrQ3U1c0ZmX1NfeDFfNmxSNG5NRk1jNXlRLW9TY282U3RfTTZWaTM4VUxiajFGVGtqaW90U3E1SG02Yks5WFI2dDhPY2pFTjQ4Qi1OeU5NeWtMUTFSZkJtVkw5RQ?oc=5",
-      "time": "19:20"
+      "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc25Vc3NxUU5lZkRKYVRkTzdYaVhrRTdORVFCRWp1VWRLS2RtN21EV01qWF9ad2lwS0hMTDl1QlRnUGlCV093R0ZZOFU2UmJLcEdxbHN6b3RuUzlQTWlHcUNCdnFxQzZJRWluTGQyNHVNeG40b1dqZ3JnUHVUcVFvYWFrZE0ycjdza25XbW5HS2ZYUmlvWTBZd1gyVTVWVWkxVHZwSlJYSzZDSjBBN2R2aDQxdGpMYS1WdjMxWW93?oc=5",
+      "time": "18:20"
     },
     {
-      "title": "Gold’s resilience faces another test as U.S. dollar hits 21-month high",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGFJOVpFck5NU2VhWEZLTkxpRVVlTV9fZG5GZnRoYnM4cEh4Qk5qYzF2MENsVmlsZG9pRDZMT0ZWUC1jbU1EZjQtVFZYeUlDSzNPUWN3bnNZYkwtVy1nenFiZ3liajkyWHpRSjhCaUp0eEpRR1pZYkZOc1F3X3h2RXd0eGNZNjdGX0x4SjlaUW1yRWl2enl5cG9zRzlsUzlrYW9fNk5EcTQ3LVJMSHZ3?oc=5",
-      "time": "21:23"
+      "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
+      "time": "16:29"
     },
     {
-      "title": "Gold 2027: The skew is back",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNQnhzZ0hfczFycFdEOVg4VkdvbWxvOUMwRlNxdF93VGwxMzV3Zk5XR3FDNXYwUU9KTXFuOUFkUm9oSXh5enQ4VTR0UGF4SG1oNEgxcnN2VzRYeHNoaU45WEJ4QlVLaUllOGE1MA?oc=5",
-      "time": "19:43"
+      "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNek5lMnlrZ2M3YkY4VFprVTlWSFZVVFhIZTBrbDlOTHB1a3JCX2xMZWZRblZybXBXR0U4RWFVb0hyZlduUl9vX0ZrU19DempZTkpKZ0t1cjFNUHNLV1BvZFBvaEVKUlg0cEZiNThSV3YtWW5mTm5MYkdKN05XRGdYUkdFMDhvVGZ3bzdGVDNGeW1sU2JrRmptNFJfOVVySm45Q2NlQjF3QmJLNGNtUFAtcWV4VzY?oc=5",
+      "time": "05:00"
     }
   ],
   "history": {
@@ -457,6 +457,11 @@
         "ts": "2026-12-21T14:00",
         "xau": 3628.08,
         "xag": 42.48
+      },
+      {
+        "ts": "2026-12-21T15:00",
+        "xau": 3629.89,
+        "xag": 42.14
       }
     ],
     "daily": [
@@ -477,8 +482,8 @@
       },
       {
         "date": "2026-12-21",
-        "xau": 3628.08,
-        "xag": 42.48
+        "xau": 3629.89,
+        "xag": 42.14
       }
     ]
   }

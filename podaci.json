@@ -1,11 +1,11 @@
 {
-  "updated": "22.12.2026 11:44",
+  "updated": "22.12.2026 12:39",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 68985,
+        "sell": 68971,
         "buy": 63533,
         "stale": false,
         "unavailable": false
@@ -13,16 +13,16 @@
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 69084,
-        "buy": 64183,
+        "sell": 69079,
+        "buy": 64177,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 69352,
-        "buy": 65904,
+        "sell": 69423,
+        "buy": 65962,
         "stale": false,
         "unavailable": false
       },
@@ -40,7 +40,7 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 133883,
+        "sell": 133855,
         "buy": 127067,
         "stale": false,
         "unavailable": false
@@ -48,16 +48,16 @@
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 134991,
-        "buy": 127096,
+        "sell": 134981,
+        "buy": 127083,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 129145,
-        "buy": 129145,
+        "sell": 129260,
+        "buy": 129260,
         "stale": false,
         "unavailable": false
       },
@@ -75,7 +75,7 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 412221,
+        "sell": 412135,
         "buy": 395223,
         "stale": false,
         "unavailable": false
@@ -83,16 +83,16 @@
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 414690,
-        "buy": 394522,
+        "sell": 414660,
+        "buy": 394483,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 398917,
-        "buy": 398917,
+        "sell": 399273,
+        "buy": 399273,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6761,
-        "buy": 4531,
+        "sell": 6750,
+        "buy": 4518,
         "stale": false,
         "unavailable": false
       },
@@ -127,8 +127,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 6743,
-        "buy": 4843,
+        "sell": 6733,
+        "buy": 4837,
         "stale": false,
         "unavailable": false
       },
@@ -167,15 +167,15 @@
     }
   },
   "spot": {
-    "xau": 3585.79,
-    "xag": 41.2,
+    "xau": 3589.49,
+    "xag": 41.0,
     "eurUsd": 1.0699,
     "eurRsd": 117.8,
     "usdRsd": 110.1
   },
   "news": [
     {
-      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
       "time": "05:25"
@@ -507,6 +507,11 @@
         "ts": "2026-12-22T11:00",
         "xau": 3585.79,
         "xag": 41.2
+      },
+      {
+        "ts": "2026-12-22T12:00",
+        "xau": 3589.49,
+        "xag": 41.0
       }
     ],
     "daily": [
@@ -532,8 +537,8 @@
       },
       {
         "date": "2026-12-22",
-        "xau": 3585.79,
-        "xag": 41.2
+        "xau": 3589.49,
+        "xag": 41.0
       }
     ]
   }

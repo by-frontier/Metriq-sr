@@ -1,28 +1,28 @@
 {
-  "updated": "22.12.2026 21:39",
+  "updated": "23.12.2026 09:00",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 69069,
-        "buy": 63630,
+        "sell": 69405,
+        "buy": 63955,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 69180,
-        "buy": 64275,
+        "sell": 69558,
+        "buy": 64622,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 69492,
-        "buy": 66032,
+        "sell": 69844,
+        "buy": 66361,
         "stale": false,
         "unavailable": false
       },
@@ -40,24 +40,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 134051,
-        "buy": 127260,
+        "sell": 134723,
+        "buy": 127911,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 135178,
-        "buy": 127277,
+        "sell": 135917,
+        "buy": 127965,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 129396,
-        "buy": 129396,
+        "sell": 130041,
+        "buy": 130041,
         "stale": false,
         "unavailable": false
       },
@@ -75,24 +75,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 412743,
-        "buy": 395823,
+        "sell": 414835,
+        "buy": 397848,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 415264,
-        "buy": 395085,
+        "sell": 417535,
+        "buy": 397220,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 399694,
-        "buy": 399694,
+        "sell": 401684,
+        "buy": 401684,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6783,
-        "buy": 4553,
+        "sell": 6791,
+        "buy": 4559,
         "stale": false,
         "unavailable": false
       },
@@ -127,8 +127,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 6775,
-        "buy": 4869,
+        "sell": 6800,
+        "buy": 4887,
         "stale": false,
         "unavailable": false
       },
@@ -167,24 +167,24 @@
     }
   },
   "spot": {
-    "xau": 3595.62,
-    "xag": 41.36,
-    "eurUsd": 1.0699,
-    "eurRsd": 117.8,
-    "usdRsd": 110.1
+    "xau": 3610.57,
+    "xag": 41.45,
+    "eurUsd": 1.0702,
+    "eurRsd": 117.79,
+    "usdRsd": 110.06
   },
   "news": [
+    {
+      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+      "time": "03:36"
+    },
     {
       "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
       "time": "13:30"
-    },
-    {
-      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-      "time": "16:51"
     },
     {
       "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
@@ -193,22 +193,22 @@
       "time": "20:17"
     },
     {
-      "title": "World’s Largest Gold Mine Set to Grow Even Bigger",
+      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
       "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0Y0T1pyYnVnVC1QWGh6ZTAyNUh3OE1fbFp0VnFKMVdrdi1WQWdkNjF0WF9ueGhVOVhUb2Npa2xGRE1Gd2RmOUxWalV6cVV0azJnVmZucUdIYmcwS0d1UDE4TGZCRUh2a0hxVmZxQlNRWVpDYlNmbzRFT2k1MFFYUXF0YzBWN3JVcVRZRk84Q3Y1ajZrSW1uZjdBMU51RGp5RUpSSDJtNEcxQU1lWGw1ZUU5M1kxZw?oc=5",
-      "time": "05:00"
-    },
-    {
-      "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
-      "time": "05:28"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+      "time": "22:02"
     },
     {
       "title": "‘Give Back the Gold!’ Milei Under Pressure After Argentina Sends Bars to UK",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1hRTXlLTjQzSC1uM25ITTIzWHhHWjdodWNmbk5aUzk2ZTRPRHFXV3RBczdaamlJQlczU1RRX0o2LThGd0dUa2FtNHBCMU9HaWJEWmY0NnV1SGxrQUEyY3VnbHNlRXBnZm5fcnR6LVVNTHF3YkExVW9aWFNoM1dPN1JNdG1QUGlQcXhpREF1V1k3WktfTEMwZDcwTjhaNS0yaXppY0Z1WDAyR29PaGhYR3hyUQ?oc=5",
       "time": "17:36"
+    },
+    {
+      "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
+      "time": "05:28"
     }
   ],
   "history": {
@@ -557,6 +557,11 @@
         "ts": "2026-12-22T21:00",
         "xau": 3595.62,
         "xag": 41.36
+      },
+      {
+        "ts": "2026-12-23T09:00",
+        "xau": 3610.57,
+        "xag": 41.45
       }
     ],
     "daily": [
@@ -584,6 +589,11 @@
         "date": "2026-12-22",
         "xau": 3595.62,
         "xag": 41.36
+      },
+      {
+        "date": "2026-12-23",
+        "xau": 3610.57,
+        "xag": 41.45
       }
     ]
   }

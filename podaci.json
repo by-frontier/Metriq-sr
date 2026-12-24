@@ -1,20 +1,20 @@
 {
-  "updated": "24.12.2026 10:42",
+  "updated": "24.12.2026 10:48",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 70238,
-        "buy": 64787,
+        "sell": 70241,
+        "buy": 64792,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 70450,
-        "buy": 65451,
+        "sell": 70461,
+        "buy": 65462,
         "stale": false,
         "unavailable": false
       },
@@ -40,16 +40,16 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 136388,
-        "buy": 129573,
+        "sell": 136396,
+        "buy": 129585,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 137659,
-        "buy": 129606,
+        "sell": 137681,
+        "buy": 129628,
         "stale": false,
         "unavailable": false
       },
@@ -75,16 +75,16 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 420010,
-        "buy": 403019,
+        "sell": 420036,
+        "buy": 403054,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 422885,
-        "buy": 402313,
+        "sell": 422952,
+        "buy": 402382,
         "stale": false,
         "unavailable": false
       },
@@ -110,7 +110,7 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6928,
+        "sell": 6927,
         "buy": 4695,
         "stale": false,
         "unavailable": false
@@ -167,63 +167,63 @@
     }
   },
   "spot": {
-    "xau": 3652.93,
-    "xag": 42.54,
+    "xau": 3653.73,
+    "xag": 42.55,
     "eurUsd": 1.0678,
     "eurRsd": 117.79,
     "usdRsd": 110.31
   },
   "news": [
     {
-      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-      "time": "06:36"
+      "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip –...",
+      "source": "Kitco",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGVWeUw1OWhfNzFPMHYybjlhcFNrQmo2TkEzeEtpNjMyeXFwRFI2RmRNMzU0cUd6VnZpdC0tbUxzSGJ1RjVycmpRTXNITW41dk5HV2VadEdkbnRMSDVKWklsOVZQMlBma2UyNXlUQk1KOXJhbWt1V1pCRFNncFhiWWRXM2lDcVBzTzNURVRrMU56N3VDdUg5d1h0ZWc5LUNiUW5maTNWM1JobWtQOVNQWTRuM2pSeGoxTVcwRg?oc=5",
+      "time": "20:58"
     },
     {
-      "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
-      "time": "20:17"
+      "title": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report",
+      "source": "Kitco",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlQxSlJ2R3BsTjRqR3dPSW03aFJFV0tpTDUtd0JVTUtPUlBmeTQ3ZF95VGg0dnM4a1FLaDBBQ3NScDl4MjRuWHB5MEdVMzB2azV4VDVzbHFjeUFVMnUzZlRsdFpzd2JxOExqRzJ6YlAyaHNGTzNRbHFXSWlZTUgya3FadHlnZ1pBNnlyTjVnTkpDTDN6S0t4dTNyeWdsU1ltRjFqQzNfVFBjS2FPczZCSDVrQVM?oc=5",
+      "time": "21:47"
     },
     {
-      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
-      "time": "21:08"
+      "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
+      "source": "Kitco",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkYteDNmMXFXYlNyallnTGtJRElEWjZITzh3bXIyN21iUTlfZjJ0dGl0TGd3aXJWeE1SUGp3UGxDRFpxZmRXb2V3eUsxYnNTSnNmZFhkTHA0TkZCV3Q4TVdpMVNTMjlkODJqYTdFT3dDUmVVQ0wtQm1jVFIzXzBoVmhlc3RUYWhuNkRVOEd6MnQtXzNPTFhpVkFNSExTbExpLUVKd2FPNA?oc=5",
+      "time": "15:00"
     },
     {
-      "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
-      "time": "13:30"
+      "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3",
+      "source": "Kitco",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUk4ydjk4OURTMFlGVmo5bnJDV0hSdVlmem1vam11MS1uMjREN2Nka2VDUnF5Q1g3a1lLNm5pMWRvYW5xZzVpWHJyVm1vTzBEY205czNTV1pEWXB4YWVZY0hzaktKOHNqLU5CRDJITUJYbE1fTTd2a1BKR3N0WTd6c1liSl83MEFUYWlWWG9mQmlhY3hlZEcyOEQxcUZvcTVzSWtDN00tUHI3QWg5SUJyVWN6TlVvS0E?oc=5",
+      "time": "13:31"
     },
     {
-      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-      "time": "22:02"
+      "title": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
+      "source": "Kitco",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGVhQW5yYjhmdUZ0cE14SVM5MWt2ZUFOQ2R5VGVJSW9uQzNySzR3SjBZbE81ZHFGMzVScjRiZ2JFX1dIa2JCeDBTMktMMzFOamVZa0NJczdDajVBTklDT1JxQ1hzc3pza3V0NDZ1YTJ1WU5rZlRGS1owSzdWTk1WdzFyMGxaZlE5WXgxUXdIb1g3NmFELTFUUGF5T2pid01xVVlBWmhDMkFKRkxUenBKdk53LW9YampD?oc=5",
+      "time": "14:08"
     },
     {
-      "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
-      "time": "05:28"
+      "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November",
+      "source": "Kitco",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRzWUhqbkpKY3dKRUQwUjVyY3hxUmI2N1h1d0V3LXdhR09RdlZ3V0lTamZUTGtzVmRIMHUxZXYxTmIyVUpNSzNVeTY1S2J2d2tadWIwQlJSbnZBenE2M2k1LU5uY0kxSV93N0pqOUg1bFdPQzBYTHMyTWR3UFVRZ2hiTXZTRXd0OHlXR2RNRXZhQTJlWEtBNGg2YXN6Nm9fZWRDVE8wLTVrRFJGV3RxSTRB?oc=5",
+      "time": "13:31"
     }
   ],
   "history": {
     "hourly": [
       {
         "ts": "2026-12-24T10:00",
-        "xau": 3652.93,
-        "xag": 42.54
+        "xau": 3653.73,
+        "xag": 42.55
       }
     ],
     "daily": [
       {
         "date": "2026-12-24",
-        "xau": 3652.93,
-        "xag": 42.54
+        "xau": 3653.73,
+        "xag": 42.55
       }
     ],
     "monthly": [
@@ -404,8 +404,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3652.93,
-        "xag": 42.54
+        "xau": 3653.73,
+        "xag": 42.55
       }
     ]
   }

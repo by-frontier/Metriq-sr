@@ -394,7 +394,24 @@ def main():
         daily.sort(key=lambda p: str(p.get("date", "")))
         daily = daily[-35:]
 
-        data["history"] = {"hourly": hourly, "daily": daily}
+        monthly = hist.get("monthly") if isinstance(hist.get("monthly"), list) else []
+        monthly_map = {}
+        for p in monthly:
+            if isinstance(p, dict) and p.get("month") and isinstance(p.get("xau"), (int, float)) and isinstance(p.get("xag"), (int, float)):
+                monthly_map[str(p.get("month"))] = {
+                    "month": str(p.get("month")),
+                    "xau": round(float(p.get("xau")), 2),
+                    "xag": round(float(p.get("xag")), 2),
+                }
+        month_key = now_dt.strftime("%Y-%m")
+        monthly_map[month_key] = {
+            "month": month_key,
+            "xau": round(float(xau_val), 2),
+            "xag": round(float(xag_val), 2),
+        }
+        monthly = [monthly_map[k] for k in sorted(monthly_map.keys())][-36:]
+
+        data["history"] = {"hourly": hourly, "daily": daily, "monthly": monthly}
 
     news_items = fetch_market_news()
     if news_items:

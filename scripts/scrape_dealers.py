@@ -2,7 +2,7 @@ import html as html_lib
 import json
 import re
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -148,6 +148,7 @@ def main():
     now_dt = datetime.now(ZoneInfo("Europe/Belgrade"))
     xau_val = (data.get("spot") or {}).get("xau")
     xag_val = (data.get("spot") or {}).get("xag")
+    locked_prev_month = None
     if isinstance(xau_val, (int, float)) and isinstance(xag_val, (int, float)):
         hist = data.get("history") if isinstance(data.get("history"), dict) else {}
         hourly = hist.get("hourly") if isinstance(hist.get("hourly"), list) else []
@@ -175,6 +176,23 @@ def main():
                     "xag": round(float(p.get("xag")), 2),
                 }
         month_key = now_dt.strftime("%Y-%m")
+        # On the 1st run of a new month, lock previous month close using goldprice.org xauClose/xagClose
+        xau_prev = spot.get("xauPrev")
+        xag_prev = spot.get("xagPrev")
+        if (
+            now_dt.day == 1
+            and month_key not in monthly_map
+            and isinstance(xau_prev, (int, float))
+            and isinstance(xag_prev, (int, float))
+        ):
+            prev_month_key = (now_dt.replace(day=1) - timedelta(days=1)).strftime("%Y-%m")
+            monthly_map[prev_month_key] = {
+                "month": prev_month_key,
+                "xau": round(float(xau_prev), 2),
+                "xag": round(float(xag_prev), 2),
+            }
+            locked_prev_month = f"{prev_month_key} ({round(float(xau_prev), 2)}/{round(float(xag_prev), 2)})"
+
         monthly_map[month_key] = {
             "month": month_key,
             "xau": round(float(xau_val), 2),
@@ -191,7 +209,10 @@ def main():
     now_bg = datetime.now(ZoneInfo("Europe/Belgrade")).strftime("%d.%m.%Y %H:%M")
     data["updated"] = now_bg
     PODACI_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("Azurirano:", now_bg, "spot:", spot)
+    if locked_prev_month:
+        print("Azurirano:", now_bg, "locked_close:", locked_prev_month, "spot:", spot)
+    else:
+        print("Azurirano:", now_bg, "spot:", spot)
 
 
 if __name__ == "__main__":

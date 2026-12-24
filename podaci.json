@@ -1,28 +1,28 @@
 {
-  "updated": "24.12.2026 09:01",
+  "updated": "10.12.2026 17:15",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 70209,
-        "buy": 64779,
+        "sell": 71005,
+        "buy": 65504,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 70480,
-        "buy": 65468,
+        "sell": 71307,
+        "buy": 66249,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 70767,
-        "buy": 67233,
+        "sell": 71702,
+        "buy": 68199,
         "stale": false,
         "unavailable": false
       },
@@ -40,24 +40,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 136331,
-        "buy": 129558,
+        "sell": 137625,
+        "buy": 131008,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 137717,
-        "buy": 129639,
+        "sell": 138734,
+        "buy": 130608,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 131750,
-        "buy": 131750,
+        "sell": 139732,
+        "buy": 133646,
         "stale": false,
         "unavailable": false
       },
@@ -75,24 +75,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 419833,
-        "buy": 402971,
+        "sell": 425641,
+        "buy": 407480,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 423065,
-        "buy": 402415,
+        "sell": 430975,
+        "buy": 409014,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 406963,
-        "buy": 406963,
+        "sell": 429709,
+        "buy": 412822,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6924,
-        "buy": 4694,
+        "sell": 7220,
+        "buy": 4733,
         "stale": false,
         "unavailable": false
       },
@@ -127,8 +127,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 6985,
-        "buy": 5015,
+        "sell": 6959,
+        "buy": 4999,
         "stale": false,
         "unavailable": false
       },
@@ -167,448 +167,215 @@
     }
   },
   "spot": {
-    "xau": 3656.77,
-    "xag": 42.53,
-    "eurUsd": 1.0678,
-    "eurRsd": 117.79,
-    "usdRsd": 110.31
+    "xau": 3769.2,
+    "xag": 44.99,
+    "eurUsd": 1.0852,
+    "eurRsd": 117.02,
+    "usdRsd": 107.83
   },
   "news": [
     {
-      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "title": "Zlato i srebro prate očekivanja oko kamatnih stopa Fed-a i kursa dolara",
       "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-      "time": "06:36"
+      "url": "https://www.bloomberg.com/markets/commodities",
+      "time": "09:15"
     },
     {
-      "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
-      "time": "20:17"
+      "title": "Potražnja centralnih banaka i ETF fondova drži podršku za XAU/USD",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/gold/",
+      "time": "08:40"
     },
     {
-      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
-      "time": "21:08"
-    },
-    {
-      "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
-      "time": "13:30"
-    },
-    {
-      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-      "time": "22:02"
-    },
-    {
-      "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
-      "time": "05:28"
+      "title": "Industrijska potražnja za srebrom i odnos Au/Ag u fokusu investitora",
+      "source": "Berza",
+      "url": "https://www.bloomberg.com/markets",
+      "time": "08:05"
     }
   ],
   "history": {
-    "hourly": [
+    "hourly": [],
+    "daily": [],
+    "monthly": [
       {
-        "ts": "2026-12-18T18:00",
-        "xau": 3646.61,
-        "xag": 42.71
+        "month": "2024-01",
+        "xau": 2039.15,
+        "xag": 22.94
       },
       {
-        "ts": "2026-12-18T19:00",
-        "xau": 3657.64,
-        "xag": 42.88
+        "month": "2024-02",
+        "xau": 2044.2,
+        "xag": 22.67
       },
       {
-        "ts": "2026-12-18T20:00",
-        "xau": 3653.93,
-        "xag": 42.78
+        "month": "2024-03",
+        "xau": 2231.56,
+        "xag": 24.97
       },
       {
-        "ts": "2026-12-18T21:00",
-        "xau": 3656.0,
-        "xag": 42.85
+        "month": "2024-04",
+        "xau": 2285.99,
+        "xag": 26.29
       },
       {
-        "ts": "2026-12-19T08:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2024-05",
+        "xau": 2327.28,
+        "xag": 30.41
       },
       {
-        "ts": "2026-12-19T09:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2024-06",
+        "xau": 2326.72,
+        "xag": 29.14
       },
       {
-        "ts": "2026-12-19T10:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2024-07",
+        "xau": 2409.69,
+        "xag": 28.35
       },
       {
-        "ts": "2026-12-19T11:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2024-08",
+        "xau": 2503.38,
+        "xag": 28.86
       },
       {
-        "ts": "2026-12-19T12:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2024-09",
+        "xau": 2664.41,
+        "xag": 31.77
       },
       {
-        "ts": "2026-12-19T13:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2024-10",
+        "xau": 2746.7,
+        "xag": 32.66
       },
       {
-        "ts": "2026-12-19T14:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2024-11",
+        "xau": 2651.25,
+        "xag": 30.61
       },
       {
-        "ts": "2026-12-19T15:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2024-12",
+        "xau": 2624.6,
+        "xag": 28.87
       },
       {
-        "ts": "2026-12-19T16:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-01",
+        "xau": 2798.2,
+        "xag": 31.31
       },
       {
-        "ts": "2026-12-19T17:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-02",
+        "xau": 2876.21,
+        "xag": 31.23
       },
       {
-        "ts": "2026-12-19T18:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-03",
+        "xau": 3086.34,
+        "xag": 34.2
       },
       {
-        "ts": "2026-12-19T19:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-04",
+        "xau": 3273.5,
+        "xag": 32.63
       },
       {
-        "ts": "2026-12-19T20:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-05",
+        "xau": 3289.55,
+        "xag": 32.99
       },
       {
-        "ts": "2026-12-19T21:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-06",
+        "xau": 3266.41,
+        "xag": 35.78
       },
       {
-        "ts": "2026-12-20T08:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-07",
+        "xau": 3285.78,
+        "xag": 37.12
       },
       {
-        "ts": "2026-12-20T09:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-08",
+        "xau": 3415.77,
+        "xag": 39.02
       },
       {
-        "ts": "2026-12-20T10:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-09",
+        "xau": 3836.23,
+        "xag": 46.86
       },
       {
-        "ts": "2026-12-20T11:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-10",
+        "xau": 4002.77,
+        "xag": 48.69
       },
       {
-        "ts": "2026-12-20T12:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-11",
+        "xau": 4217.36,
+        "xag": 56.54
       },
       {
-        "ts": "2026-12-20T13:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2025-12",
+        "xau": 4322.36,
+        "xag": 71.65
       },
       {
-        "ts": "2026-12-20T14:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2026-01",
+        "xau": 4865.35,
+        "xag": 113.95
       },
       {
-        "ts": "2026-12-20T15:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2026-02",
+        "xau": 5277.89,
+        "xag": 93.66
       },
       {
-        "ts": "2026-12-20T16:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2026-03",
+        "xau": 4670.35,
+        "xag": 88.36
       },
       {
-        "ts": "2026-12-20T17:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2026-04",
+        "xau": 4629.56,
+        "xag": 74.34
       },
       {
-        "ts": "2026-12-20T18:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2026-05",
+        "xau": 4541.88,
+        "xag": 88.36
       },
       {
-        "ts": "2026-12-20T19:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2026-06",
+        "xau": 4006.7,
+        "xag": 58.58
       },
       {
-        "ts": "2026-12-20T20:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2026-07",
+        "xau": 4041.7,
+        "xag": 57.59
       },
       {
-        "ts": "2026-12-20T21:00",
-        "xau": 3657.75,
-        "xag": 42.91
+        "month": "2026-08",
+        "xau": 4450.0,
+        "xag": 66.55
       },
       {
-        "ts": "2026-12-21T09:00",
-        "xau": 3645.7,
-        "xag": 42.72
+        "month": "2026-09",
+        "xau": 4156.1,
+        "xag": 60.43
       },
       {
-        "ts": "2026-12-21T10:00",
-        "xau": 3649.97,
-        "xag": 42.8
+        "month": "2026-10",
+        "xau": 3874.4,
+        "xag": 49.15
       },
       {
-        "ts": "2026-12-21T11:00",
-        "xau": 3645.0,
-        "xag": 42.86
+        "month": "2026-11",
+        "xau": 3625.8,
+        "xag": 43.0
       },
       {
-        "ts": "2026-12-21T12:00",
-        "xau": 3642.45,
-        "xag": 42.75
-      },
-      {
-        "ts": "2026-12-21T13:00",
-        "xau": 3636.83,
-        "xag": 42.67
-      },
-      {
-        "ts": "2026-12-21T14:00",
-        "xau": 3628.08,
-        "xag": 42.48
-      },
-      {
-        "ts": "2026-12-21T15:00",
-        "xau": 3629.89,
-        "xag": 42.14
-      },
-      {
-        "ts": "2026-12-21T16:00",
-        "xau": 3622.38,
-        "xag": 42.03
-      },
-      {
-        "ts": "2026-12-21T17:00",
-        "xau": 3626.45,
-        "xag": 42.17
-      },
-      {
-        "ts": "2026-12-21T18:00",
-        "xau": 3623.2,
-        "xag": 42.07
-      },
-      {
-        "ts": "2026-12-21T19:00",
-        "xau": 3621.72,
-        "xag": 42.08
-      },
-      {
-        "ts": "2026-12-21T20:00",
-        "xau": 3619.62,
-        "xag": 42.11
-      },
-      {
-        "ts": "2026-12-21T21:00",
-        "xau": 3614.8,
-        "xag": 41.97
-      },
-      {
-        "ts": "2026-12-22T09:00",
-        "xau": 3595.01,
-        "xag": 41.29
-      },
-      {
-        "ts": "2026-12-22T10:00",
-        "xau": 3592.79,
-        "xag": 41.3
-      },
-      {
-        "ts": "2026-12-22T11:00",
-        "xau": 3585.79,
-        "xag": 41.2
-      },
-      {
-        "ts": "2026-12-22T12:00",
-        "xau": 3589.49,
-        "xag": 41.0
-      },
-      {
-        "ts": "2026-12-22T13:00",
-        "xau": 3579.42,
-        "xag": 40.89
-      },
-      {
-        "ts": "2026-12-22T14:00",
-        "xau": 3582.31,
-        "xag": 40.84
-      },
-      {
-        "ts": "2026-12-22T15:00",
-        "xau": 3615.14,
-        "xag": 41.67
-      },
-      {
-        "ts": "2026-12-22T16:00",
-        "xau": 3607.73,
-        "xag": 41.61
-      },
-      {
-        "ts": "2026-12-22T17:00",
-        "xau": 3595.54,
-        "xag": 41.32
-      },
-      {
-        "ts": "2026-12-22T18:00",
-        "xau": 3588.6,
-        "xag": 41.08
-      },
-      {
-        "ts": "2026-12-22T19:00",
-        "xau": 3590.96,
-        "xag": 41.21
-      },
-      {
-        "ts": "2026-12-22T20:00",
-        "xau": 3595.91,
-        "xag": 41.38
-      },
-      {
-        "ts": "2026-12-22T21:00",
-        "xau": 3595.62,
-        "xag": 41.36
-      },
-      {
-        "ts": "2026-12-23T09:00",
-        "xau": 3610.57,
-        "xag": 41.45
-      },
-      {
-        "ts": "2026-12-23T10:00",
-        "xau": 3603.95,
-        "xag": 41.37
-      },
-      {
-        "ts": "2026-12-23T11:00",
-        "xau": 3608.6,
-        "xag": 41.42
-      },
-      {
-        "ts": "2026-12-23T12:00",
-        "xau": 3605.79,
-        "xag": 41.43
-      },
-      {
-        "ts": "2026-12-23T13:00",
-        "xau": 3600.58,
-        "xag": 41.33
-      },
-      {
-        "ts": "2026-12-23T14:00",
-        "xau": 3582.83,
-        "xag": 40.89
-      },
-      {
-        "ts": "2026-12-23T15:00",
-        "xau": 3591.8,
-        "xag": 41.28
-      },
-      {
-        "ts": "2026-12-23T16:00",
-        "xau": 3578.74,
-        "xag": 40.99
-      },
-      {
-        "ts": "2026-12-23T17:00",
-        "xau": 3588.23,
-        "xag": 41.33
-      },
-      {
-        "ts": "2026-12-23T18:00",
-        "xau": 3603.54,
-        "xag": 41.64
-      },
-      {
-        "ts": "2026-12-23T19:00",
-        "xau": 3605.36,
-        "xag": 41.64
-      },
-      {
-        "ts": "2026-12-23T20:00",
-        "xau": 3606.83,
-        "xag": 41.69
-      },
-      {
-        "ts": "2026-12-23T21:00",
-        "xau": 3620.35,
-        "xag": 41.96
-      },
-      {
-        "ts": "2026-12-24T09:00",
-        "xau": 3656.77,
-        "xag": 42.53
-      }
-    ],
-    "daily": [
-      {
-        "date": "2026-12-18",
-        "xau": 3656.0,
-        "xag": 42.85
-      },
-      {
-        "date": "2026-12-19",
-        "xau": 3657.75,
-        "xag": 42.91
-      },
-      {
-        "date": "2026-12-20",
-        "xau": 3657.75,
-        "xag": 42.91
-      },
-      {
-        "date": "2026-12-21",
-        "xau": 3614.8,
-        "xag": 41.97
-      },
-      {
-        "date": "2026-12-22",
-        "xau": 3595.62,
-        "xag": 41.36
-      },
-      {
-        "date": "2026-12-23",
-        "xau": 3620.35,
-        "xag": 41.96
-      },
-      {
-        "date": "2026-12-24",
-        "xau": 3656.77,
-        "xag": 42.53
+        "month": "2026-12",
+        "xau": 3656.9,
+        "xag": 41.56
       }
     ]
   }

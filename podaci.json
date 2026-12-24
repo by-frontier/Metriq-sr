@@ -1,5 +1,5 @@
 {
-  "updated": "24.12.2026 16:45",
+  "updated": "24.12.2026 17:07",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,8 +24,8 @@
     }
   },
   "spot": {
-    "xau": 3639.59,
-    "xag": 42.58,
+    "xau": 3633.04,
+    "xag": 42.55,
     "eurUsd": 1.0678,
     "eurRsd": 117.79,
     "usdRsd": 110.31
@@ -35,7 +35,7 @@
       "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-      "time": "11:24"
+      "time": "15:55"
     },
     {
       "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
@@ -74,13 +74,18 @@
         "ts": "2026-12-24T16:00",
         "xau": 3639.59,
         "xag": 42.58
+      },
+      {
+        "ts": "2026-12-24T17:00",
+        "xau": 3633.04,
+        "xag": 42.55
       }
     ],
     "daily": [
       {
         "date": "2026-12-24",
-        "xau": 3639.59,
-        "xag": 42.58
+        "xau": 3633.04,
+        "xag": 42.55
       }
     ],
     "monthly": [
@@ -261,8 +266,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3639.59,
-        "xag": 42.58
+        "xau": 3633.04,
+        "xag": 42.55
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updated": "24.12.2026 15:47",
+  "updated": "10.12.2026 17:15",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,265 +24,215 @@
     }
   },
   "spot": {
-    "xau": 3632.4,
-    "xag": 42.39,
-    "eurUsd": 1.0678,
-    "eurRsd": 117.79,
-    "usdRsd": 110.31
+    "xau": 3769.2,
+    "xag": 44.99,
+    "eurUsd": 1.0852,
+    "eurRsd": 117.02,
+    "usdRsd": 107.83
   },
   "news": [
     {
-      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "title": "Zlato i srebro prate očekivanja oko kamatnih stopa Fed-a i kursa dolara",
       "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-      "time": "11:24"
+      "url": "https://www.bloomberg.com/markets/commodities",
+      "time": "09:15"
     },
     {
-      "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
-      "time": "20:17"
+      "title": "Potražnja centralnih banaka i ETF fondova drži podršku za XAU/USD",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/gold/",
+      "time": "08:40"
     },
     {
-      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
-      "time": "21:08"
-    },
-    {
-      "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
-      "time": "13:30"
-    },
-    {
-      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-      "time": "22:02"
-    },
-    {
-      "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
-      "time": "05:28"
+      "title": "Industrijska potražnja za srebrom i odnos Au/Ag u fokusu investitora",
+      "source": "Berza",
+      "url": "https://www.bloomberg.com/markets",
+      "time": "08:05"
     }
   ],
   "history": {
-    "hourly": [
-      {
-        "ts": "2026-12-24T11:00",
-        "xau": 3648.13,
-        "xag": 42.57
-      },
-      {
-        "ts": "2026-12-24T12:00",
-        "xau": 3645.52,
-        "xag": 42.48
-      },
-      {
-        "ts": "2026-12-24T13:00",
-        "xau": 3637.97,
-        "xag": 42.45
-      },
-      {
-        "ts": "2026-12-24T14:00",
-        "xau": 3642.42,
-        "xag": 42.7
-      },
-      {
-        "ts": "2026-12-24T15:00",
-        "xau": 3632.4,
-        "xag": 42.39
-      }
-    ],
-    "daily": [
-      {
-        "date": "2026-12-24",
-        "xau": 3632.4,
-        "xag": 42.39
-      }
-    ],
+    "hourly": [],
+    "daily": [],
     "monthly": [
       {
         "month": "2024-01",
-        "xau": 2039.15,
-        "xag": 22.94
+        "xau": 2053.25,
+        "xag": 23.09
       },
       {
         "month": "2024-02",
-        "xau": 2044.2,
-        "xag": 22.67
+        "xau": 2048.05,
+        "xag": 22.68
       },
       {
         "month": "2024-03",
-        "xau": 2231.56,
-        "xag": 24.97
+        "xau": 2214.35,
+        "xag": 24.54
       },
       {
         "month": "2024-04",
-        "xau": 2285.99,
-        "xag": 26.29
+        "xau": 2291.4,
+        "xag": 26.66
       },
       {
         "month": "2024-05",
-        "xau": 2327.28,
-        "xag": 30.41
+        "xau": 2348.25,
+        "xag": 31.27
       },
       {
         "month": "2024-06",
-        "xau": 2326.72,
-        "xag": 29.14
+        "xau": 2330.9,
+        "xag": 29.1
       },
       {
         "month": "2024-07",
-        "xau": 2409.69,
-        "xag": 28.35
+        "xau": 2426.3,
+        "xag": 28.56
       },
       {
         "month": "2024-08",
-        "xau": 2503.38,
+        "xau": 2503.34,
         "xag": 28.86
       },
       {
         "month": "2024-09",
-        "xau": 2664.41,
-        "xag": 31.77
+        "xau": 2629.95,
+        "xag": 31.08
       },
       {
         "month": "2024-10",
-        "xau": 2746.7,
-        "xag": 32.66
+        "xau": 2734.15,
+        "xag": 33.59
       },
       {
         "month": "2024-11",
-        "xau": 2651.25,
-        "xag": 30.61
+        "xau": 2651.05,
+        "xag": 30.7
       },
       {
         "month": "2024-12",
-        "xau": 2624.6,
-        "xag": 28.87
+        "xau": 2609.1,
+        "xag": 28.91
       },
       {
         "month": "2025-01",
-        "xau": 2798.2,
-        "xag": 31.31
+        "xau": 2812.05,
+        "xag": 31.61
       },
       {
         "month": "2025-02",
-        "xau": 2876.21,
-        "xag": 31.23
+        "xau": 2834.55,
+        "xag": 31.14
       },
       {
         "month": "2025-03",
-        "xau": 3086.34,
-        "xag": 34.2
+        "xau": 3115.1,
+        "xag": 34.06
       },
       {
         "month": "2025-04",
-        "xau": 3273.5,
-        "xag": 32.63
+        "xau": 3302.05,
+        "xag": 32.23
       },
       {
         "month": "2025-05",
-        "xau": 3289.55,
-        "xag": 32.99
+        "xau": 3277.55,
+        "xag": 33.08
       },
       {
         "month": "2025-06",
-        "xau": 3266.41,
-        "xag": 35.78
+        "xau": 3287.45,
+        "xag": 35.98
       },
       {
         "month": "2025-07",
-        "xau": 3285.78,
-        "xag": 37.12
+        "xau": 3298.85,
+        "xag": 36.22
       },
       {
         "month": "2025-08",
-        "xau": 3415.77,
-        "xag": 39.02
+        "xau": 3429.15,
+        "xag": 38.8
       },
       {
         "month": "2025-09",
-        "xau": 3836.23,
-        "xag": 46.86
+        "xau": 3825.3,
+        "xag": 46.18
       },
       {
         "month": "2025-10",
-        "xau": 4002.77,
-        "xag": 48.69
+        "xau": 4011.5,
+        "xag": 48.96
       },
       {
         "month": "2025-11",
-        "xau": 4217.36,
-        "xag": 56.54
+        "xau": 4191.05,
+        "xag": 53.91
       },
       {
         "month": "2025-12",
-        "xau": 4322.36,
-        "xag": 71.65
+        "xau": 4367.8,
+        "xag": 71.99
       },
       {
         "month": "2026-01",
-        "xau": 4865.35,
-        "xag": 113.95
+        "xau": 4981.85,
+        "xag": 103.19
       },
       {
         "month": "2026-02",
-        "xau": 5277.89,
-        "xag": 93.66
+        "xau": 5222.3,
+        "xag": 89.98
       },
       {
         "month": "2026-03",
-        "xau": 4670.35,
-        "xag": 88.36
+        "xau": 4608.35,
+        "xag": 72.69
       },
       {
         "month": "2026-04",
-        "xau": 4629.56,
-        "xag": 74.34
+        "xau": 4611.35,
+        "xag": 73.55
       },
       {
         "month": "2026-05",
-        "xau": 4541.88,
-        "xag": 88.36
+        "xau": 4545.95,
+        "xag": 75.79
       },
       {
         "month": "2026-06",
-        "xau": 4006.7,
-        "xag": 58.58
+        "xau": 4026.05,
+        "xag": 58.8
       },
       {
         "month": "2026-07",
-        "xau": 4041.7,
-        "xag": 57.59
+        "xau": 4026.6,
+        "xag": 57.73
       },
       {
         "month": "2026-08",
-        "xau": 4450.0,
-        "xag": 66.55
+        "xau": 4562.75,
+        "xag": 70.26
       },
       {
         "month": "2026-09",
-        "xau": 4156.1,
-        "xag": 60.43
+        "xau": 4159.32,
+        "xag": 60.5
       },
       {
         "month": "2026-10",
-        "xau": 3874.4,
-        "xag": 49.15
+        "xau": 3876.73,
+        "xag": 49.13
       },
       {
         "month": "2026-11",
-        "xau": 3625.8,
-        "xag": 43.0
+        "xau": 3626.54,
+        "xag": 42.98
       },
       {
         "month": "2026-12",
-        "xau": 3632.4,
-        "xag": 42.39
+        "xau": 3656.9,
+        "xag": 41.56
       }
     ]
   }

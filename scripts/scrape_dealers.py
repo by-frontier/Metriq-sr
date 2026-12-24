@@ -1,5 +1,5 @@
-import json
 import html as html_lib
+import json
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime
@@ -7,181 +7,12 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import requests
-from bs4 import BeautifulSoup
 
 PODACI_PATH = Path("podaci.json")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36",
     "Accept-Language": "sr-RS,sr;q=0.9,en;q=0.8",
 }
-
-
-def _clean_text(html_str: str) -> str:
-    soup = BeautifulSoup(html_str, "html.parser")
-    for tag in soup(["script", "style", "noscript"]):
-        tag.decompose()
-    return soup.get_text(" ", strip=True)
-
-
-def _to_int_rsd(raw: str) -> int | None:
-    if not raw:
-        return None
-    cleaned = re.sub(r"\s+", "", raw).split(",")[0].replace(".", "")
-    if cleaned.isdigit():
-        return int(cleaned)
-    return None
-
-
-def fetch_tavex_product(url: str, min_val: int, max_val: int) -> tuple[int, int] | None:
-    """Parse Tavex 1-4 pcs sell price and Kupujemo (buy) price from exact product page."""
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=15)
-        if not r.ok:
-            print(f"[tavex] HTTP {r.status_code} for {url}")
-            return None
-        text = _clean_text(r.text)
-
-        sell_v = None
-        for pat in (
-            r"1\s*[-–]\s*4\s*(?:kom\.?|komada)?\s*[-–:]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-            r"Vrednost proizvoda\s*\(1\s*kom\.?\)\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-            r"Prodajemo\s*(?:1\+|1\s*kom)?\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-        ):
-            m = re.search(pat, text, re.I)
-            if m:
-                cand = _to_int_rsd(m.group(1))
-                if cand and min_val <= cand <= max_val:
-                    sell_v = cand
-                    break
-
-        buy_v = None
-        for pat in (
-            r"Kupujemo\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-            r"Otkupna cena\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-        ):
-            m = re.search(pat, text, re.I)
-            if m:
-                cand = _to_int_rsd(m.group(1))
-                if cand and min_val <= cand <= max_val:
-                    buy_v = cand
-                    break
-
-        if sell_v and buy_v and sell_v >= buy_v:
-            return sell_v, buy_v
-        print(f"[tavex] parse miss {url}: sell={sell_v}, buy={buy_v}")
-    except Exception as exc:
-        print(f"[tavex] error {url}: {exc}")
-    return None
-
-
-def fetch_zlatni_standard_product(url: str, min_val: int, max_val: int) -> tuple[int, int] | None:
-    """Parse Zlatni Standard Spot/Lager sell price and INSTANT otkup buy price."""
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=15)
-        if not r.ok:
-            print(f"[zs] HTTP {r.status_code} for {url}")
-            return None
-        text = _clean_text(r.text)
-
-        sell_v = None
-        for pat in (
-            r"Spot\s*/\s*Lager\s*(?:Prodajna\s*)?Cena\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-            r"Lager\s*osnovica\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-            r"([\d.]+(?:,\d{2})?)\s*(?:dinara|din|RSD)\s*(?=SMART otkup|Lager|Dodaj u korpu)",
-        ):
-            m = re.search(pat, text, re.I)
-            if m:
-                cand = _to_int_rsd(m.group(1))
-                if cand and min_val <= cand <= max_val:
-                    sell_v = cand
-                    break
-
-        buy_v = None
-        for pat in (
-            r"INSTANT\s*otkup\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-            r"Otkupna\s*cena\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:dinara|din|RSD)",
-        ):
-            m_buy = re.search(pat, text, re.I)
-            if m_buy:
-                cand = _to_int_rsd(m_buy.group(1))
-                if cand and min_val <= cand <= max_val:
-                    buy_v = cand
-                    break
-
-        if sell_v and buy_v and sell_v >= buy_v:
-            return sell_v, buy_v
-        print(f"[zs] parse miss {url}: sell={sell_v}, buy={buy_v}")
-    except Exception as exc:
-        print(f"[zs] error {url}: {exc}")
-    return None
-
-
-def fetch_gaga_all() -> dict[str, tuple[int, int]]:
-    """Parse each Gaga product card independently even if title spans multiple tags."""
-    out: dict[str, tuple[int, int]] = {}
-    try:
-        r = requests.get(
-            "https://www.menjacnicegaga.rs/sr/investiciono-zlato-i-srebro",
-            headers=HEADERS,
-            timeout=15,
-        )
-        if not r.ok:
-            print(f"[gaga] HTTP {r.status_code}")
-            return out
-        soup = BeautifulSoup(r.text, "html.parser")
-        for tag in soup(["script", "style", "noscript"]):
-            tag.decompose()
-
-        specs = {
-            "ah5": (re.compile(r"Argor\s*[-–]?\s*Heraeus\s*poluga\s*5\s*g\b", re.I), 45000, 140000),
-            "ah10": (re.compile(r"Argor\s*[-–]?\s*Heraeus\s*poluga\s*10\s*g\b", re.I), 90000, 260000),
-            "ah1oz": (re.compile(r"Argor\s*[-–]?\s*Heraeus\s*poluga\s*1\s*unca\b", re.I), 260000, 750000),
-            "phil1oz": (re.compile(r"Bečka\s*Filharmonija\s*srebro\s*1\s*oz\b", re.I), 3500, 25000),
-        }
-
-        containers = soup.find_all(["article", "div", "section", "li", "tr"])
-        for key, (title_re, lo_b, hi_b) in specs.items():
-            best_chunk = None
-            best_len = 10**9
-            for el in containers:
-                txt = el.get_text(" ", strip=True)
-                if len(txt) < 20 or len(txt) > 1200:
-                    continue
-                if title_re.search(txt) and "Otkupljujemo" in txt:
-                    if len(txt) < best_len:
-                        best_len = len(txt)
-                        best_chunk = txt
-            if not best_chunk:
-                print(f"[gaga] card miss for {key}")
-                continue
-
-            m_title = title_re.search(best_chunk)
-            chunk = best_chunk[m_title.start():] if m_title else best_chunk
-            m_buy = re.search(r"Otkupljujemo(?:\s*za)?\s*[:\-]?\s*([\d.\s]+(?:,\d{2})?)\s*(?:RSD|din)", chunk, re.I)
-            if not m_buy:
-                print(f"[gaga] buy miss for {key}")
-                continue
-            buy_v = _to_int_rsd(m_buy.group(1))
-            before_buy = chunk[:m_buy.start()]
-            # Prefer prices before any bulk-discount column ("10+ kom", "20+ kom")
-            m_bulk = re.search(r"\b\d+\+\s*kom\b", before_buy, re.I)
-            sell_zone = before_buy[:m_bulk.start()] if m_bulk else before_buy
-            sell_matches = re.findall(r"([\d.\s]+(?:,\d{2})?)\s*(?:RSD|din)", sell_zone, re.I)
-            if not sell_matches and m_bulk:
-                sell_matches = re.findall(r"([\d.\s]+(?:,\d{2})?)\s*(?:RSD|din)", before_buy, re.I)
-            sell_v = None
-            for raw_s in sell_matches:
-                cand = _to_int_rsd(raw_s)
-                if cand and lo_b <= cand <= hi_b:
-                    sell_v = cand
-                    break
-            if sell_v and buy_v and lo_b <= sell_v <= hi_b and lo_b <= buy_v <= hi_b and sell_v >= buy_v:
-                out[key] = (sell_v, buy_v)
-            else:
-                print(f"[gaga] range miss for {key}: sell={sell_v}, buy={buy_v}")
-    except Exception as exc:
-        print(f"[gaga] error: {exc}")
-    return out
 
 
 def fetch_spot_and_fx() -> dict:
@@ -248,8 +79,6 @@ def fetch_spot_and_fx() -> dict:
     return spot
 
 
-
-
 def fetch_market_news(max_items: int = 6) -> list[dict]:
     """Fetch latest gold & silver headlines from Bloomberg & open metals RSS feeds."""
     feeds = [
@@ -306,67 +135,9 @@ def fetch_market_news(max_items: int = 6) -> list[dict]:
 
     return items
 
+
 def main():
     data = json.loads(PODACI_PATH.read_text(encoding="utf-8"))
-    dealers = data.get("dealers", {})
-
-    gaga_prices = fetch_gaga_all()
-    targets = {
-        "ah5": {
-            "tavex": (fetch_tavex_product, "https://tavex.rs/zlato/zlatna-poluga-5g-argor-heraeus/", 45000, 140000),
-            "zs": (fetch_zlatni_standard_product, "https://zlatnistandard.rs/proizvod/argor-heraeus-5g-zlatna-plocica/", 45000, 140000),
-        },
-        "ah10": {
-            "tavex": (fetch_tavex_product, "https://tavex.rs/zlato/zlatna-poluga-10g-argor-heraeus/", 90000, 260000),
-            "zs": (fetch_zlatni_standard_product, "https://zlatnistandard.rs/proizvod/argor-heraeus-10g-zlatna-plocica/", 90000, 260000),
-        },
-        "ah1oz": {
-            "tavex": (fetch_tavex_product, "https://tavex.rs/zlato/zlatna-poluga-1oz-argor-heraeus/", 260000, 750000),
-            "zs": (fetch_zlatni_standard_product, "https://zlatnistandard.rs/proizvod/argor-heraeus-1-oz-zlatna-poluga/", 260000, 750000),
-        },
-        "phil1oz": {
-            "tavex": (fetch_tavex_product, "https://tavex.rs/srebro/1-unce-austrijska-filharmonija/", 3500, 25000),
-            "zs": None,  # Zlatni Standard nema srebrnjak Filharmoniju 1 oz u ponudi
-        },
-    }
-
-    for prod_key, prod_targets in targets.items():
-        rows = dealers.get(prod_key, [])
-        for row in rows:
-            rid = row.get("id")
-            if rid == "as":
-                row["sell"] = None
-                row["buy"] = None
-                row["stale"] = False
-                row["unavailable"] = True
-                row["note"] = "Cena na upit"
-                continue
-            if rid == "gaga":
-                if prod_key in gaga_prices:
-                    row["sell"], row["buy"] = gaga_prices[prod_key]
-                    row["stale"] = False
-                    row["unavailable"] = False
-                    row.pop("note", None)
-                else:
-                    row["stale"] = True
-                continue
-            t = prod_targets.get(rid)
-            if t is None:
-                row["sell"] = None
-                row["buy"] = None
-                row["stale"] = False
-                row["unavailable"] = True
-                row["note"] = "Nema u ponudi"
-                continue
-            fn, url, min_v, max_v = t
-            pair = fn(url, min_v, max_v)
-            if pair:
-                row["sell"], row["buy"] = pair
-                row["stale"] = False
-                row["unavailable"] = False
-                row.pop("note", None)
-            else:
-                row["stale"] = True
 
     spot = fetch_spot_and_fx()
     if spot:
@@ -420,7 +191,7 @@ def main():
     now_bg = datetime.now(ZoneInfo("Europe/Belgrade")).strftime("%d.%m.%Y %H:%M")
     data["updated"] = now_bg
     PODACI_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("Azurirano:", now_bg, "gaga:", gaga_prices, "spot:", spot)
+    print("Azurirano:", now_bg, "spot:", spot)
 
 
 if __name__ == "__main__":

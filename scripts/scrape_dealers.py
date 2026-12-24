@@ -176,16 +176,17 @@ def main():
                     "xag": round(float(p.get("xag")), 2),
                 }
         month_key = now_dt.strftime("%Y-%m")
+        prev_month_key = (now_dt.replace(day=1) - timedelta(days=1)).strftime("%Y-%m")
         # On the 1st run of a new month, lock previous month close using goldprice.org xauClose/xagClose
+        # (or fill prev_month if it is missing from history.monthly so no gap appears)
         xau_prev = spot.get("xauPrev")
         xag_prev = spot.get("xagPrev")
         if (
-            now_dt.day == 1
-            and month_key not in monthly_map
+            month_key not in monthly_map
+            and (now_dt.day == 1 or prev_month_key not in monthly_map)
             and isinstance(xau_prev, (int, float))
             and isinstance(xag_prev, (int, float))
         ):
-            prev_month_key = (now_dt.replace(day=1) - timedelta(days=1)).strftime("%Y-%m")
             monthly_map[prev_month_key] = {
                 "month": prev_month_key,
                 "xau": round(float(xau_prev), 2),

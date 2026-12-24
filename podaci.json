@@ -1,148 +1,5 @@
 {
-  "updated": "24.12.2026 10:48",
-  "dealers": {
-    "ah5": [
-      {
-        "id": "gaga",
-        "name": "Gaga",
-        "sell": 70241,
-        "buy": 64792,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "zs",
-        "name": "Zlatni Standard",
-        "sell": 70461,
-        "buy": 65462,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "tavex",
-        "name": "Tavex",
-        "sell": 70760,
-        "buy": 67234,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "as",
-        "name": "Zlatara AS",
-        "sell": null,
-        "buy": null,
-        "stale": false,
-        "unavailable": true,
-        "note": "Cena na upit"
-      }
-    ],
-    "ah10": [
-      {
-        "id": "gaga",
-        "name": "Gaga",
-        "sell": 136396,
-        "buy": 129585,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "zs",
-        "name": "Zlatni Standard",
-        "sell": 137681,
-        "buy": 129628,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "tavex",
-        "name": "Tavex",
-        "sell": 131752,
-        "buy": 131752,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "as",
-        "name": "Zlatara AS",
-        "sell": null,
-        "buy": null,
-        "stale": false,
-        "unavailable": true,
-        "note": "Cena na upit"
-      }
-    ],
-    "ah1oz": [
-      {
-        "id": "gaga",
-        "name": "Gaga",
-        "sell": 420036,
-        "buy": 403054,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "zs",
-        "name": "Zlatni Standard",
-        "sell": 422952,
-        "buy": 402382,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "tavex",
-        "name": "Tavex",
-        "sell": 406971,
-        "buy": 406971,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "as",
-        "name": "Zlatara AS",
-        "sell": null,
-        "buy": null,
-        "stale": false,
-        "unavailable": true,
-        "note": "Cena na upit"
-      }
-    ],
-    "phil1oz": [
-      {
-        "id": "gaga",
-        "name": "Gaga",
-        "sell": 6927,
-        "buy": 4695,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "zs",
-        "name": "Zlatni Standard",
-        "sell": null,
-        "buy": null,
-        "stale": false,
-        "unavailable": true,
-        "note": "Nema u ponudi"
-      },
-      {
-        "id": "tavex",
-        "name": "Tavex",
-        "sell": 6992,
-        "buy": 5025,
-        "stale": false,
-        "unavailable": false
-      },
-      {
-        "id": "as",
-        "name": "Zlatara AS",
-        "sell": null,
-        "buy": null,
-        "stale": false,
-        "unavailable": true,
-        "note": "Cena na upit"
-      }
-    ]
-  },
+  "updated": "10.12.2026 17:15",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -167,65 +24,35 @@
     }
   },
   "spot": {
-    "xau": 3653.73,
-    "xag": 42.55,
-    "eurUsd": 1.0678,
-    "eurRsd": 117.79,
-    "usdRsd": 110.31
+    "xau": 3769.2,
+    "xag": 44.99,
+    "eurUsd": 1.0852,
+    "eurRsd": 117.02,
+    "usdRsd": 107.83
   },
   "news": [
     {
-      "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip –...",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGVWeUw1OWhfNzFPMHYybjlhcFNrQmo2TkEzeEtpNjMyeXFwRFI2RmRNMzU0cUd6VnZpdC0tbUxzSGJ1RjVycmpRTXNITW41dk5HV2VadEdkbnRMSDVKWklsOVZQMlBma2UyNXlUQk1KOXJhbWt1V1pCRFNncFhiWWRXM2lDcVBzTzNURVRrMU56N3VDdUg5d1h0ZWc5LUNiUW5maTNWM1JobWtQOVNQWTRuM2pSeGoxTVcwRg?oc=5",
-      "time": "20:58"
+      "title": "Zlato i srebro prate očekivanja oko kamatnih stopa Fed-a i kursa dolara",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/markets/commodities",
+      "time": "09:15"
     },
     {
-      "title": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report",
+      "title": "Potražnja centralnih banaka i ETF fondova drži podršku za XAU/USD",
       "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlQxSlJ2R3BsTjRqR3dPSW03aFJFV0tpTDUtd0JVTUtPUlBmeTQ3ZF95VGg0dnM4a1FLaDBBQ3NScDl4MjRuWHB5MEdVMzB2azV4VDVzbHFjeUFVMnUzZlRsdFpzd2JxOExqRzJ6YlAyaHNGTzNRbHFXSWlZTUgya3FadHlnZ1pBNnlyTjVnTkpDTDN6S0t4dTNyeWdsU1ltRjFqQzNfVFBjS2FPczZCSDVrQVM?oc=5",
-      "time": "21:47"
+      "url": "https://www.kitco.com/news/gold/",
+      "time": "08:40"
     },
     {
-      "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkYteDNmMXFXYlNyallnTGtJRElEWjZITzh3bXIyN21iUTlfZjJ0dGl0TGd3aXJWeE1SUGp3UGxDRFpxZmRXb2V3eUsxYnNTSnNmZFhkTHA0TkZCV3Q4TVdpMVNTMjlkODJqYTdFT3dDUmVVQ0wtQm1jVFIzXzBoVmhlc3RUYWhuNkRVOEd6MnQtXzNPTFhpVkFNSExTbExpLUVKd2FPNA?oc=5",
-      "time": "15:00"
-    },
-    {
-      "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUk4ydjk4OURTMFlGVmo5bnJDV0hSdVlmem1vam11MS1uMjREN2Nka2VDUnF5Q1g3a1lLNm5pMWRvYW5xZzVpWHJyVm1vTzBEY205czNTV1pEWXB4YWVZY0hzaktKOHNqLU5CRDJITUJYbE1fTTd2a1BKR3N0WTd6c1liSl83MEFUYWlWWG9mQmlhY3hlZEcyOEQxcUZvcTVzSWtDN00tUHI3QWg5SUJyVWN6TlVvS0E?oc=5",
-      "time": "13:31"
-    },
-    {
-      "title": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGVhQW5yYjhmdUZ0cE14SVM5MWt2ZUFOQ2R5VGVJSW9uQzNySzR3SjBZbE81ZHFGMzVScjRiZ2JFX1dIa2JCeDBTMktMMzFOamVZa0NJczdDajVBTklDT1JxQ1hzc3pza3V0NDZ1YTJ1WU5rZlRGS1owSzdWTk1WdzFyMGxaZlE5WXgxUXdIb1g3NmFELTFUUGF5T2pid01xVVlBWmhDMkFKRkxUenBKdk53LW9YampD?oc=5",
-      "time": "14:08"
-    },
-    {
-      "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRzWUhqbkpKY3dKRUQwUjVyY3hxUmI2N1h1d0V3LXdhR09RdlZ3V0lTamZUTGtzVmRIMHUxZXYxTmIyVUpNSzNVeTY1S2J2d2tadWIwQlJSbnZBenE2M2k1LU5uY0kxSV93N0pqOUg1bFdPQzBYTHMyTWR3UFVRZ2hiTXZTRXd0OHlXR2RNRXZhQTJlWEtBNGg2YXN6Nm9fZWRDVE8wLTVrRFJGV3RxSTRB?oc=5",
-      "time": "13:31"
+      "title": "Industrijska potražnja za srebrom i odnos Au/Ag u fokusu investitora",
+      "source": "Berza",
+      "url": "https://www.bloomberg.com/markets",
+      "time": "08:05"
     }
   ],
   "history": {
-    "hourly": [
-      {
-        "ts": "2026-12-24T10:00",
-        "xau": 3653.73,
-        "xag": 42.55
-      }
-    ],
-    "daily": [
-      {
-        "date": "2026-12-24",
-        "xau": 3653.73,
-        "xag": 42.55
-      }
-    ],
+    "hourly": [],
+    "daily": [],
     "monthly": [
       {
         "month": "2024-01",
@@ -404,8 +231,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3653.73,
-        "xag": 42.55
+        "xau": 3656.9,
+        "xag": 41.56
       }
     ]
   }

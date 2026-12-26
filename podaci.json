@@ -1,5 +1,5 @@
 {
-  "updated": "25.12.2026 21:34",
+  "updated": "26.12.2026 08:50",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -26,22 +26,22 @@
   "spot": {
     "xau": 3636.99,
     "xag": 42.62,
-    "eurUsd": 1.0704,
-    "eurRsd": 117.83,
-    "usdRsd": 110.08
+    "eurUsd": 1.07,
+    "eurRsd": 117.85,
+    "usdRsd": 110.14
   },
   "news": [
-    {
-      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-      "time": "18:56"
-    },
     {
       "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
       "time": "20:17"
+    },
+    {
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+      "time": "18:56"
     },
     {
       "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -62,10 +62,10 @@
       "time": "22:02"
     },
     {
-      "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
+      "title": "Lloyds Named ‘Irrevocable’ Partner for Giant PNG Copper Mine",
       "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
-      "time": "05:28"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmVycy0xenZJMVhYZVl2NFNJZWNrVndvcnZodmlOTmFrMjEzNGMtT2xiQkpLZk9fbEN2YXRtekw3UTJZU2FqamVTRV9xSWo2SWlqQmpuWVpiYlYyNXQ1RTRveTZXeEVGUG1CX3Frdl84T016dk5oVlA5dW9XSGpBcE1GcFNaZjl4RzhrckRHZTYwaG5QTWUzTzBuYVhiRWV1aS11ZXZWMnl5bHJWQ2c?oc=5",
+      "time": "15:09"
     }
   ],
   "history": {
@@ -164,6 +164,11 @@
         "ts": "2026-12-25T21:00",
         "xau": 3636.99,
         "xag": 42.62
+      },
+      {
+        "ts": "2026-12-26T08:00",
+        "xau": 3636.99,
+        "xag": 42.62
       }
     ],
     "daily": [
@@ -174,6 +179,11 @@
       },
       {
         "date": "2026-12-25",
+        "xau": 3636.99,
+        "xag": 42.62
+      },
+      {
+        "date": "2026-12-26",
         "xau": 3636.99,
         "xag": 42.62
       }

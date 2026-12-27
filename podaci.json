@@ -1,5 +1,5 @@
 {
-  "updated": "27.12.2026 18:28",
+  "updated": "27.12.2026 19:36",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -62,10 +62,10 @@
       "time": "22:02"
     },
     {
-      "title": "Watch Hiroshima and Nagasaki: The Radiation Secret",
+      "title": "US Farmers’ Biofuels Win Doesn’t Mean Fight Is Over",
       "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWFDZlVDSFY2NEdSUkVPVTZxMkV1WHhmekFHQ3dtbDNoQ3FBRElZV3VTRTQyc3kxYURnRkl6c2Z3d1hld0ZxbEFjdS1aTm9naXN2Ny01Tm1QQjR1ZkRCaW1HMk11VXBrdG4tVkVoY2RoOTZxMTZLR1dWWm9RREk3WFJ4NW5mMnYxbm1TallCUEliX0hkQ1VMUGZyTlpnV2c?oc=5",
-      "time": "09:02"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkxGSUk5UkRibjI0N3locktJWmFTTlN0WV9iS2lES19kT3BqaDhhT2ZBeldOWlQza3dWZUpuNGlySWItbS1ZblN5ZzkzZmRsejZaT2pMbHotM0JvZE5ERzlXUVdpbUZ4ekx4U0UxOThObEJ5bUs1cHRqaXNwQnhPU3JCdnZtb1lSMWY2RXRfRmNCVVlBZFR4ZnFBSmV6S19ydHRLWFBObw?oc=5",
+      "time": "12:19"
     }
   ],
   "history": {
@@ -287,6 +287,11 @@
       },
       {
         "ts": "2026-12-27T18:00",
+        "xau": 3636.99,
+        "xag": 42.62
+      },
+      {
+        "ts": "2026-12-27T19:00",
         "xau": 3636.99,
         "xag": 42.62
       }

@@ -1,5 +1,5 @@
 {
-  "updated": "28.12.2026 09:27",
+  "updated": "28.12.2026 10:55",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,8 +24,8 @@
     }
   },
   "spot": {
-    "xau": 3598.84,
-    "xag": 41.72,
+    "xau": 3603.15,
+    "xag": 41.75,
     "eurUsd": 1.0698,
     "eurRsd": 117.74,
     "usdRsd": 110.06
@@ -35,7 +35,7 @@
       "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
-      "time": "04:43"
+      "time": "08:07"
     },
     {
       "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
@@ -59,7 +59,7 @@
       "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-      "time": "07:50"
+      "time": "08:23"
     },
     {
       "title": "Watch Why Gold Could Rebound in 2027",
@@ -309,6 +309,11 @@
         "ts": "2026-12-28T09:00",
         "xau": 3598.84,
         "xag": 41.72
+      },
+      {
+        "ts": "2026-12-28T10:00",
+        "xau": 3603.15,
+        "xag": 41.75
       }
     ],
     "daily": [
@@ -334,8 +339,8 @@
       },
       {
         "date": "2026-12-28",
-        "xau": 3598.84,
-        "xag": 41.72
+        "xau": 3603.15,
+        "xag": 41.75
       }
     ],
     "monthly": [
@@ -516,8 +521,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3598.84,
-        "xag": 41.72
+        "xau": 3603.15,
+        "xag": 41.75
       }
     ]
   }

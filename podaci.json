@@ -1,5 +1,5 @@
 {
-  "updated": "28.12.2026 12:44",
+  "updated": "28.12.2026 13:52",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,8 +24,8 @@
     }
   },
   "spot": {
-    "xau": 3596.39,
-    "xag": 41.77,
+    "xau": 3593.43,
+    "xag": 41.7,
     "eurUsd": 1.0698,
     "eurRsd": 117.74,
     "usdRsd": 110.06
@@ -36,6 +36,12 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
       "time": "08:07"
+    },
+    {
+      "title": "Where to Invest 10 Lakh: How Top Bets Fared In Rough 2026",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZEVqQ0pkX04zbmtLdEhRVXM5Y3hORkVPQVhWS2R3MTEwbmRXeUJWM2V2VEFkMDVPeEFWOXB3bE5CeV9aN3BTc0Z0c1phMUItbXBZam81VFpyTDk4SnI2RVVuN2Z5ZlZPbG9RbVB6WjBVUzhtSWVPZ1NqTWxCcjh0OEhwOW92c3c?oc=5",
+      "time": "03:30"
     },
     {
       "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
@@ -60,12 +66,6 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUNfNXJMdmRkbE85R1NsSmtwM0dOdTZkd1U4TGk5am1CdUVaU090eWdvUG9SVWlsUDNEU3FQbTRleUNvd3Q4S053OGtzTUV0cWlOUzF6RDljYU9QbXoxc29Gd1EzeDBNS2x1UnZfZTEzN3gwSElXSjY5Vi0xOUhhVDROZzdZRjRJUzdzNmtn?oc=5",
       "time": "16:45"
-    },
-    {
-      "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
-      "time": "13:30"
     }
   ],
   "history": {
@@ -324,6 +324,11 @@
         "ts": "2026-12-28T12:00",
         "xau": 3596.39,
         "xag": 41.77
+      },
+      {
+        "ts": "2026-12-28T13:00",
+        "xau": 3593.43,
+        "xag": 41.7
       }
     ],
     "daily": [
@@ -349,8 +354,8 @@
       },
       {
         "date": "2026-12-28",
-        "xau": 3596.39,
-        "xag": 41.77
+        "xau": 3593.43,
+        "xag": 41.7
       }
     ],
     "monthly": [
@@ -531,8 +536,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3596.39,
-        "xag": 41.77
+        "xau": 3593.43,
+        "xag": 41.7
       }
     ]
   }

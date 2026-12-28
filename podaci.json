@@ -1,5 +1,5 @@
 {
-  "updated": "28.12.2026 16:46",
+  "updated": "28.12.2026 17:47",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,8 +24,8 @@
     }
   },
   "spot": {
-    "xau": 3596.1,
-    "xag": 41.8,
+    "xau": 3585.5,
+    "xag": 41.72,
     "eurUsd": 1.0698,
     "eurRsd": 117.74,
     "usdRsd": 110.06
@@ -35,7 +35,7 @@
       "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
-      "time": "13:12"
+      "time": "15:47"
     },
     {
       "title": "Where to Invest 10 Lakh: How Top Bets Fared In Rough 2026",
@@ -344,6 +344,11 @@
         "ts": "2026-12-28T16:00",
         "xau": 3596.1,
         "xag": 41.8
+      },
+      {
+        "ts": "2026-12-28T17:00",
+        "xau": 3585.5,
+        "xag": 41.72
       }
     ],
     "daily": [
@@ -369,8 +374,8 @@
       },
       {
         "date": "2026-12-28",
-        "xau": 3596.1,
-        "xag": 41.8
+        "xau": 3585.5,
+        "xag": 41.72
       }
     ],
     "monthly": [
@@ -551,8 +556,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3596.1,
-        "xag": 41.8
+        "xau": 3585.5,
+        "xag": 41.72
       }
     ]
   }

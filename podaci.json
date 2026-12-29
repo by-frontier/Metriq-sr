@@ -1,5 +1,5 @@
 {
-  "updated": "29.12.2026 12:42",
+  "updated": "29.12.2026 13:50",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,18 +24,24 @@
     }
   },
   "spot": {
-    "xau": 3594.32,
-    "xag": 42.62,
+    "xau": 3589.31,
+    "xag": 42.29,
     "eurUsd": 1.0679,
     "eurRsd": 117.53,
     "usdRsd": 110.06
   },
   "news": [
     {
+      "title": "South Africa’s Rand Hits Record Correlation With Gold Prices",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5",
+      "time": "10:36"
+    },
+    {
       "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjE1LVRXbTdCaF9YbFgzeXQ1YWRPX0dWMGF2UkFndGFZOGZYZjRsRFU0QjNrMzRaeXQ4b1pESXo1MGR3bVpiS3FSdjU0NndhNzNGZjFZWmJiaV9sejVXd1JKUjhidkNISk9ySTF0SkJUUjdScGNZeWFzeUNHNlJ3Y1k2V2RoempFTjZ6NnI4SWFzeU5CbnBTVXVmelY4X3hkYTJwYzZTR3RpeHhXanU1cHhBSQ?oc=5",
-      "time": "07:20"
+      "time": "12:19"
     },
     {
       "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
@@ -60,12 +66,6 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
       "time": "11:27"
-    },
-    {
-      "title": "India Nifty Looks to Beat Odds for 11th Straight Year of Gains",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjJycXZIMFlpRlNjcldQNzhGS0Z2dmJpWkNpWXUxa0FtODlIbXdXajJQd2syOWpiOWYzX0RMT2NiaVhwSDlfVk5SQ0FuQU8zazJudnJoVjNBU1Jvck9zNGEyTnJCYS1rN3UzbXZSQm9JVUxBVUhCZURORGNSR1hUSFZ0UldfUDMtMVhIX3VfakhaY2dRa1RnOFM1NzlHUC1QNm1JaTB2aE43ekY0eU9qNThSYW9LWUJGV2xB?oc=5",
-      "time": "14:45"
     }
   ],
   "history": {
@@ -389,6 +389,11 @@
         "ts": "2026-12-29T12:00",
         "xau": 3594.32,
         "xag": 42.62
+      },
+      {
+        "ts": "2026-12-29T13:00",
+        "xau": 3589.31,
+        "xag": 42.29
       }
     ],
     "daily": [
@@ -419,8 +424,8 @@
       },
       {
         "date": "2026-12-29",
-        "xau": 3594.32,
-        "xag": 42.62
+        "xau": 3589.31,
+        "xag": 42.29
       }
     ],
     "monthly": [
@@ -601,8 +606,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3594.32,
-        "xag": 42.62
+        "xau": 3589.31,
+        "xag": 42.29
       }
     ]
   }

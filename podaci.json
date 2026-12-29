@@ -1,5 +1,5 @@
 {
-  "updated": "28.12.2026 21:37",
+  "updated": "29.12.2026 09:09",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,18 +24,24 @@
     }
   },
   "spot": {
-    "xau": 3591.43,
-    "xag": 41.86,
-    "eurUsd": 1.0698,
-    "eurRsd": 117.74,
+    "xau": 3614.51,
+    "xag": 42.52,
+    "eurUsd": 1.0679,
+    "eurRsd": 117.53,
     "usdRsd": 110.06
   },
   "news": [
     {
+      "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjE1LVRXbTdCaF9YbFgzeXQ1YWRPX0dWMGF2UkFndGFZOGZYZjRsRFU0QjNrMzRaeXQ4b1pESXo1MGR3bVpiS3FSdjU0NndhNzNGZjFZWmJiaV9sejVXd1JKUjhidkNISk9ySTF0SkJUUjdScGNZeWFzeUNHNlJ3Y1k2V2RoempFTjZ6NnI4SWFzeU5CbnBTVXVmelY4X3hkYTJwYzZTR3RpeHhXanU1cHhBSQ?oc=5",
+      "time": "07:20"
+    },
+    {
       "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
-      "time": "15:47"
+      "time": "19:42"
     },
     {
       "title": "Where to Invest 10 Lakh: How Top Bets Fared In Rough 2026",
@@ -56,16 +62,10 @@
       "time": "21:08"
     },
     {
-      "title": "Watch Why Gold Could Rebound in 2027",
+      "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
       "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUNfNXJMdmRkbE85R1NsSmtwM0dOdTZkd1U4TGk5am1CdUVaU090eWdvUG9SVWlsUDNEU3FQbTRleUNvd3Q4S053OGtzTUV0cWlOUzF6RDljYU9QbXoxc29Gd1EzeDBNS2x1UnZfZTEzN3gwSElXSjY5Vi0xOUhhVDROZzdZRjRJUzdzNmtn?oc=5",
-      "time": "16:45"
-    },
-    {
-      "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
-      "time": "13:30"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
+      "time": "06:57"
     }
   ],
   "history": {
@@ -369,6 +369,11 @@
         "ts": "2026-12-28T21:00",
         "xau": 3591.43,
         "xag": 41.86
+      },
+      {
+        "ts": "2026-12-29T09:00",
+        "xau": 3614.51,
+        "xag": 42.52
       }
     ],
     "daily": [
@@ -396,6 +401,11 @@
         "date": "2026-12-28",
         "xau": 3591.43,
         "xag": 41.86
+      },
+      {
+        "date": "2026-12-29",
+        "xau": 3614.51,
+        "xag": 42.52
       }
     ],
     "monthly": [
@@ -576,8 +586,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3591.43,
-        "xag": 41.86
+        "xau": 3614.51,
+        "xag": 42.52
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updated": "29.12.2026 16:44",
+  "updated": "29.12.2026 17:44",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,8 +24,8 @@
     }
   },
   "spot": {
-    "xau": 3562.92,
-    "xag": 41.8,
+    "xau": 3562.31,
+    "xag": 41.49,
     "eurUsd": 1.0679,
     "eurRsd": 117.53,
     "usdRsd": 110.06
@@ -41,7 +41,7 @@
       "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjE1LVRXbTdCaF9YbFgzeXQ1YWRPX0dWMGF2UkFndGFZOGZYZjRsRFU0QjNrMzRaeXQ4b1pESXo1MGR3bVpiS3FSdjU0NndhNzNGZjFZWmJiaV9sejVXd1JKUjhidkNISk9ySTF0SkJUUjdScGNZeWFzeUNHNlJ3Y1k2V2RoempFTjZ6NnI4SWFzeU5CbnBTVXVmelY4X3hkYTJwYzZTR3RpeHhXanU1cHhBSQ?oc=5",
-      "time": "12:19"
+      "time": "15:39"
     },
     {
       "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
@@ -409,6 +409,11 @@
         "ts": "2026-12-29T16:00",
         "xau": 3562.92,
         "xag": 41.8
+      },
+      {
+        "ts": "2026-12-29T17:00",
+        "xau": 3562.31,
+        "xag": 41.49
       }
     ],
     "daily": [
@@ -439,8 +444,8 @@
       },
       {
         "date": "2026-12-29",
-        "xau": 3562.92,
-        "xag": 41.8
+        "xau": 3562.31,
+        "xag": 41.49
       }
     ],
     "monthly": [
@@ -621,8 +626,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3562.92,
-        "xag": 41.8
+        "xau": 3562.31,
+        "xag": 41.49
       }
     ]
   }

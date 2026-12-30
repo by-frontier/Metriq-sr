@@ -1,5 +1,5 @@
 {
-  "updated": "30.12.2026 12:39",
+  "updated": "30.12.2026 13:48",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,8 +24,8 @@
     }
   },
   "spot": {
-    "xau": 3540.09,
-    "xag": 40.87,
+    "xau": 3530.32,
+    "xag": 40.89,
     "eurUsd": 1.0651,
     "eurRsd": 117.48,
     "usdRsd": 110.3
@@ -35,7 +35,7 @@
       "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-      "time": "07:10"
+      "time": "11:42"
     },
     {
       "title": "South Africa’s Rand Hits Record Correlation With Gold Prices",
@@ -70,11 +70,6 @@
   ],
   "history": {
     "hourly": [
-      {
-        "ts": "2026-12-24T21:00",
-        "xau": 3636.99,
-        "xag": 42.62
-      },
       {
         "ts": "2026-12-25T09:00",
         "xau": 3636.99,
@@ -429,6 +424,11 @@
         "ts": "2026-12-30T12:00",
         "xau": 3540.09,
         "xag": 40.87
+      },
+      {
+        "ts": "2026-12-30T13:00",
+        "xau": 3530.32,
+        "xag": 40.89
       }
     ],
     "daily": [
@@ -464,8 +464,8 @@
       },
       {
         "date": "2026-12-30",
-        "xau": 3540.09,
-        "xag": 40.87
+        "xau": 3530.32,
+        "xag": 40.89
       }
     ],
     "monthly": [
@@ -646,8 +646,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3540.09,
-        "xag": 40.87
+        "xau": 3530.32,
+        "xag": 40.89
       }
     ]
   }

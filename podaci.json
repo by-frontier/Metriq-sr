@@ -1,5 +1,5 @@
 {
-  "updated": "29.12.2026 21:39",
+  "updated": "30.12.2026 09:01",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,13 +24,19 @@
     }
   },
   "spot": {
-    "xau": 3542.84,
-    "xag": 41.14,
-    "eurUsd": 1.0679,
-    "eurRsd": 117.53,
-    "usdRsd": 110.06
+    "xau": 3561.91,
+    "xag": 41.4,
+    "eurUsd": 1.0651,
+    "eurRsd": 117.48,
+    "usdRsd": 110.3
   },
   "news": [
+    {
+      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+      "time": "03:49"
+    },
     {
       "title": "South Africa’s Rand Hits Record Correlation With Gold Prices",
       "source": "Bloomberg",
@@ -56,25 +62,14 @@
       "time": "03:30"
     },
     {
-      "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+      "title": "Ghana Cedi Gains Most in Four Months; GoldBod Sells More Dollars",
       "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1BpLXp2bGZqRnVpZl92b1pMVVMtRUhwOWE2X0RiaDE1alhMMlQ5cWVBV1ZwNnpuclN2b0FGeHhoT2JoZmhPZkd0ai15c1QyeUY5ZEpVLXVfVG1kOWNSNmRKZFQ0MGtkQkc0eWFYSHc3cldVOEc0LWlsN3dEN3BUdjgxdUhJc1dEM2c1Rzd3bmFkdzhOenhUdzBQWlhjTjhaaXB5cU1OWWRQRVhlTkxNQTZROGxMdw?oc=5",
-      "time": "17:10"
-    },
-    {
-      "title": "War and Rates: Hindsight’s Biggest Trades in 2026",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTNXQ0J1OWNOUkt6ZzRNZ0FlTUZnUXhvcnpSS194amI2cmNXd1huTFc3NGpPT3cxV2dDQXM3STA3bVVBTFFRSmdCdF9tV0RLeFR6S01YMGtfX19weW9UZkFZQk43Y1h3S2RHTVZ2bFBpRDFDanZpclFjQWlXWlc1a0lrQUZTVWZHQmVUN0dVN0pwZUNLZFRjVkJiTnVQcUV4NmEybHJGbTU?oc=5",
-      "time": "10:11"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY29DQlV0bEpUeGl6cXYzemR4WlFkWHRJWVU1S0Q4MTJGRExCbXpneWpySUJzMmpaMkEwU01kUFktUFpDTlhrSTNEZ3gxa2htcWQwX0Vudzh2U2hkWDZEcHExNURwUFplSnpyalVXZ2lRTU9lY09LV1FLdkFydWd5NUhCbHFHSmpUTXlnSV9UMlFSdVlvVjZfdGJOak01MnVDcTk2UjNNcTYtMmFnZkJEZjBzRXE?oc=5",
+      "time": "16:24"
     }
   ],
   "history": {
     "hourly": [
-      {
-        "ts": "2026-12-24T17:00",
-        "xau": 3634.47,
-        "xag": 42.54
-      },
       {
         "ts": "2026-12-24T18:00",
         "xau": 3631.96,
@@ -429,6 +424,11 @@
         "ts": "2026-12-29T21:00",
         "xau": 3542.84,
         "xag": 41.14
+      },
+      {
+        "ts": "2026-12-30T09:00",
+        "xau": 3561.91,
+        "xag": 41.4
       }
     ],
     "daily": [
@@ -461,6 +461,11 @@
         "date": "2026-12-29",
         "xau": 3542.84,
         "xag": 41.14
+      },
+      {
+        "date": "2026-12-30",
+        "xau": 3561.91,
+        "xag": 41.4
       }
     ],
     "monthly": [
@@ -641,8 +646,8 @@
       },
       {
         "month": "2026-12",
-        "xau": 3542.84,
-        "xag": 41.14
+        "xau": 3561.91,
+        "xag": 41.4
       }
     ]
   }

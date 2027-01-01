@@ -1,5 +1,5 @@
 {
-  "updated": "31.12.2026 21:35",
+  "updated": "01.01.2027 09:09",
   "fed": {
     "rate": "4,00% – 4,25%",
     "meeting": "8–9. dec 2026.",
@@ -24,11 +24,11 @@
     }
   },
   "spot": {
-    "xau": 3575.57,
-    "xag": 42.45,
-    "eurUsd": 1.0603,
-    "eurRsd": 117.43,
-    "usdRsd": 110.75
+    "xau": 3577.63,
+    "xag": 42.26,
+    "eurUsd": 1.0572,
+    "eurRsd": 117.42,
+    "usdRsd": 111.07
   },
   "news": [
     {
@@ -56,25 +56,20 @@
       "time": "19:14"
     },
     {
-      "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
-      "time": "19:42"
-    },
-    {
       "title": "Ghana Cedi Gains Most in Four Months; GoldBod Sells More Dollars",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY29DQlV0bEpUeGl6cXYzemR4WlFkWHRJWVU1S0Q4MTJGRExCbXpneWpySUJzMmpaMkEwU01kUFktUFpDTlhrSTNEZ3gxa2htcWQwX0Vudzh2U2hkWDZEcHExNURwUFplSnpyalVXZ2lRTU9lY09LV1FLdkFydWd5NUhCbHFHSmpUTXlnSV9UMlFSdVlvVjZfdGJOak01MnVDcTk2UjNNcTYtMmFnZkJEZjBzRXE?oc=5",
       "time": "16:24"
+    },
+    {
+      "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
+      "time": "19:42"
     }
   ],
   "history": {
     "hourly": [
-      {
-        "ts": "2026-12-26T16:00",
-        "xau": 3636.99,
-        "xag": 42.62
-      },
       {
         "ts": "2026-12-26T17:00",
         "xau": 3636.99,
@@ -429,6 +424,11 @@
         "ts": "2026-12-31T21:00",
         "xau": 3575.57,
         "xag": 42.45
+      },
+      {
+        "ts": "2027-01-01T09:00",
+        "xau": 3577.63,
+        "xag": 42.26
       }
     ],
     "daily": [
@@ -471,14 +471,14 @@
         "date": "2026-12-31",
         "xau": 3575.57,
         "xag": 42.45
+      },
+      {
+        "date": "2027-01-01",
+        "xau": 3577.63,
+        "xag": 42.26
       }
     ],
     "monthly": [
-      {
-        "month": "2024-01",
-        "xau": 2053.25,
-        "xag": 23.09
-      },
       {
         "month": "2024-02",
         "xau": 2048.05,
@@ -653,6 +653,11 @@
         "month": "2026-12",
         "xau": 3575.57,
         "xag": 42.45
+      },
+      {
+        "month": "2027-01",
+        "xau": 3577.63,
+        "xag": 42.26
       }
     ]
   }

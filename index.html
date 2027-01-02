@@ -2556,7 +2556,7 @@
       line-height: 1 !important;
       white-space: nowrap !important;
       border: 1px solid transparent !important;
-      transition: background 0.22s ease, color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, transform 0.14s ease !important;
+      transition: background 0.22s ease, color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, transform 0.14s ease;
     }
     nav#viewTabs .view-tab:active {
       transform: scale(0.97);
@@ -2622,7 +2622,7 @@
         0 16px 40px rgba(0, 0, 0, 0.52),
         0 4px 12px rgba(0, 0, 0, 0.28),
         inset 0 1px 0 rgba(255, 255, 255, 0.14),
-        inset 0 -1px 0 rgba(251, 191, 36, 0.08) !important;
+        inset 0 -1px 0 rgba(56, 189, 248, 0.10) !important;
     }
     #bottomNavBar .bottom-nav-inner {
       position: relative !important;
@@ -2648,7 +2648,7 @@
         0 3px 10px rgba(245, 158, 11, 0.09),
         inset 0 1px 0 rgba(254, 243, 199, 0.18) !important;
       transform: translateX(0%) !important;
-      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
       will-change: transform;
     }
     #bottomNavBar .bottom-nav-indicator::after {
@@ -2698,20 +2698,20 @@
       cursor: pointer !important;
       user-select: none !important;
       -webkit-tap-highlight-color: transparent !important;
-      transition: color 0.24s ease, transform 0.14s ease !important;
+      transition: color 0.24s ease, transform 0.14s ease;
     }
     #bottomNavBar .bottom-nav-btn svg {
       width: 19px !important;
       height: 19px !important;
       stroke-width: 1.85 !important;
       flex-shrink: 0 !important;
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), stroke-width 0.2s ease, filter 0.24s ease !important;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), stroke-width 0.2s ease, filter 0.24s ease;
     }
     #bottomNavBar .bottom-nav-btn span {
       display: block !important;
       line-height: 1.1 !important;
       text-align: center !important;
-      transition: transform 0.24s ease !important;
+      transition: transform 0.24s ease;
     }
     #bottomNavBar .bottom-nav-btn:active {
       transform: scale(0.94) !important;
@@ -3212,7 +3212,7 @@
       padding: 0 !important;
     }
 
-    /* === v132: UNIFIED MODERN ACCORDION CARD (#ratioMarketGroupCard) — lock identical borders across ALL states (normal/:hover/:focus/:active) === */
+    /* === v141: UNIFIED ACCORDION CARD + PULS + CALMER SATIN GOLD (#d9b95b) IN KLASIČAN === */
     #ratioMarketGroupCard {
       overflow: hidden !important;
       border-radius: 1rem !important;
@@ -3263,7 +3263,7 @@
       justify-content: center !important;
       gap: 6px !important;
       position: relative !important;
-      transition: background-color 0.2s ease !important;
+      transition: background-color 0.2s ease;
       -webkit-tap-highlight-color: transparent !important;
     }
     #ratioMarketGroupCard #fxChevron,
@@ -3278,9 +3278,14 @@
       width: 11px !important;
       height: 6px !important;
       transform-origin: center center !important;
-      transition: transform 0.25s ease, color 0.2s ease !important;
+      transition: transform 0.25s ease;
     }
 
+    #ratioMarketGroupCard #fxChevron.rotate-180,
+    #ratioMarketGroupCard #ratioChevron.rotate-180,
+    #ratioMarketGroupCard #marketChevron.rotate-180 {
+      transform: rotate(180deg) !important;
+    }
     #ratioMarketGroupCard .grid-drawer > .grid-drawer-inner {
       padding-left: 14px !important;
       padding-right: 14px !important;
@@ -3291,25 +3296,24 @@
     #ratioMarketGroupCard #fxToggleBtn .rm-btn-title,
     #ratioMarketGroupCard #ratioToggleBtn .rm-btn-title,
     #ratioMarketGroupCard #marketToggleBtn .rm-btn-title {
-      letter-spacing: 0.14em !important;
+      letter-spacing: 0.16em !important;
       font-size: 11px !important;
       line-height: 1.2 !important;
     }
 
-    /* Klasičan (dark): luxury obsidian-navy glass card with gold crown specular edge, etched gradient dividers & metallic gold typography */
+    /* 1. Klasičan (dark): intensified Sapphire Blue (Varijanta A: Safir, pojačana) borders/crowns/chevrons + satin gold text (#d9b95b) */
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard {
       position: relative !important;
       background:
-        radial-gradient(ellipse 90% 55% at 50% 0%, rgba(56, 189, 248, 0.14) 0%, transparent 65%),
-        radial-gradient(ellipse 75% 55% at 100% 100%, rgba(251, 191, 36, 0.10) 0%, transparent 72%),
-        linear-gradient(180deg, rgba(13, 27, 52, 0.94) 0%, rgba(7, 15, 32, 0.97) 100%) !important;
-      border: 1px solid rgba(251, 191, 36, 0.28) !important;
+        radial-gradient(ellipse 92% 58% at 50% 0%, rgba(56, 189, 248, 0.18) 0%, transparent 66%),
+        radial-gradient(ellipse 78% 58% at 100% 100%, rgba(14, 165, 233, 0.12) 0%, transparent 72%),
+        linear-gradient(180deg, rgba(13, 29, 58, 0.94) 0%, rgba(7, 16, 36, 0.97) 100%) !important;
+      border: 1px solid rgba(56, 189, 248, 0.50) !important;
       border-radius: 1.05rem !important;
       box-shadow:
-        0 12px 30px rgba(0, 0, 0, 0.45),
-        0 0 24px rgba(56, 189, 248, 0.05),
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        inset 0 -1px 0 rgba(251, 191, 36, 0.08) !important;
+        0 10px 26px rgba(0, 0, 0, 0.42),
+        0 0 18px rgba(56, 189, 248, 0.12),
+        inset 0 1px 0 rgba(125, 211, 252, 0.16) !important;
     }
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard::before {
       content: '' !important;
@@ -3318,10 +3322,10 @@
       left: 12% !important;
       right: 12% !important;
       height: 1.5px !important;
-      background: linear-gradient(90deg, transparent 0%, rgba(251, 191, 36, 0.72) 50%, transparent 100%) !important;
+      background: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.92) 50%, transparent 100%) !important;
       pointer-events: none !important;
       z-index: 2 !important;
-      box-shadow: 0 1px 10px rgba(251, 191, 36, 0.35) !important;
+      box-shadow: 0 1px 12px rgba(56, 189, 248, 0.50) !important;
     }
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #fxRatesCard,
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioPulseCard {
@@ -3339,9 +3343,9 @@
       background: linear-gradient(
         90deg,
         transparent 3%,
-        rgba(56, 189, 248, 0.28) 28%,
-        rgba(251, 191, 36, 0.36) 50%,
-        rgba(56, 189, 248, 0.28) 72%,
+        rgba(56, 189, 248, 0.34) 28%,
+        rgba(56, 189, 248, 0.56) 50%,
+        rgba(56, 189, 248, 0.34) 72%,
         transparent 97%
       ) !important;
       pointer-events: none !important;
@@ -3349,138 +3353,211 @@
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #marketSessionCard {
       border-bottom: none !important;
     }
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn,
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn,
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn {
-      min-height: 58px !important;
-      padding: 12px 18px !important;
-    }
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn:hover,
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn:hover,
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn:hover {
-      background: radial-gradient(ellipse 80% 100% at 50% 50%, rgba(251, 191, 36, 0.085) 0%, transparent 72%) !important;
+      background: radial-gradient(ellipse 80% 100% at 50% 50%, rgba(56, 189, 248, 0.13) 0%, transparent 72%) !important;
     }
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn .rm-btn-title,
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn .rm-btn-title,
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn .rm-btn-title {
-      letter-spacing: 0.18em !important;
-      font-size: 11px !important;
-      font-weight: 800 !important;
-      background: linear-gradient(180deg, #fef3c7 0%, #f5c85b 100%) !important;
-      -webkit-background-clip: text !important;
-      background-clip: text !important;
-      -webkit-text-fill-color: transparent !important;
-      color: #fde68a !important;
-      filter: drop-shadow(0 1px 6px rgba(251, 191, 36, 0.22)) !important;
+      background: none !important;
+      -webkit-background-clip: border-box !important;
+      background-clip: border-box !important;
+      -webkit-text-fill-color: #d9b95b !important;
+      color: #d9b95b !important;
+      filter: none !important;
+      font-weight: 700 !important;
     }
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #fxChevron,
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioChevron,
     body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #marketChevron {
-      color: rgba(251, 191, 36, 0.82) !important;
-      filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.35)) !important;
+      color: rgba(125, 211, 252, 0.95) !important;
+      filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.45)) !important;
     }
 
-    /* Da Vinči (dark): antique obsidian & brushed-brass instrument panel with engraved gradient dividers & gold-leaf typography */
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard {
+    /* PULS dugme (#auAgRatioBadge) + strelica (#exchangePulseArrow) */
+    body:not(.ui-light):not(.ui-industrial) #auAgRatioBadge,
+    body:not(.ui-light):not(.ui-industrial) #auAgRatioBadge:focus,
+    body:not(.ui-light):not(.ui-industrial) #auAgRatioBadge:focus-visible,
+    body:not(.ui-light):not(.ui-industrial) #auAgRatioBadge:active {
       position: relative !important;
-      background:
-        radial-gradient(ellipse 85% 55% at 50% 0%, rgba(212, 175, 55, 0.16) 0%, transparent 65%),
-        radial-gradient(ellipse 70% 50% at 100% 100%, rgba(180, 130, 38, 0.12) 0%, transparent 72%),
-        linear-gradient(180deg, rgba(28, 20, 12, 0.96) 0%, rgba(14, 10, 6, 0.98) 100%) !important;
-      border: 1px solid rgba(212, 175, 55, 0.44) !important;
-      border-radius: 0.5rem !important;
-      box-shadow:
-        0 12px 30px rgba(0, 0, 0, 0.50),
-        0 0 22px rgba(212, 175, 55, 0.06),
-        inset 0 0 0 1px rgba(253, 230, 138, 0.08) !important;
+      background: linear-gradient(180deg, rgba(13, 29, 58, 0.94) 0%, rgba(7, 16, 36, 0.97) 100%) !important;
+      border: 1px solid rgba(56, 189, 248, 0.50) !important;
+      color: #d9b95b !important;
+      outline: none !important;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.34), 0 0 12px rgba(56, 189, 248, 0.12), inset 0 1px 0 rgba(125, 211, 252, 0.18) !important;
+      -webkit-tap-highlight-color: transparent !important;
     }
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard::before {
+    body:not(.ui-light):not(.ui-industrial) #auAgRatioBadge:hover {
+      background: linear-gradient(180deg, rgba(18, 38, 72, 0.96) 0%, rgba(10, 22, 46, 0.98) 100%) !important;
+      border-color: rgba(56, 189, 248, 0.72) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #auAgRatioBadge > span,
+    body:not(.ui-light):not(.ui-industrial) #auAgRatioBadge > svg {
+      color: #d9b95b !important;
+      background: none !important;
+      -webkit-text-fill-color: #d9b95b !important;
+      filter: none !important;
+      text-shadow: none !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #exchangePulseArrow {
+      color: rgba(125, 211, 252, 0.95) !important;
+      filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.45)) !important;
+    }
+
+    /* Otvorena PULS fioka (#exchangeDetailsDrawer) i sve unutar nje */
+    body:not(.ui-light):not(.ui-industrial) #exchangeDetailsDrawer {
+      background: linear-gradient(180deg, rgba(7, 16, 33, 0.92) 0%, rgba(6, 13, 27, 0.96) 100%) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsCard {
+      position: relative !important;
+      overflow: hidden !important;
+      background: linear-gradient(180deg, rgba(13, 29, 58, 0.93) 0%, rgba(7, 16, 36, 0.97) 100%) !important;
+      border: 1px solid rgba(56, 189, 248, 0.50) !important;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.40), 0 0 16px rgba(56, 189, 248, 0.10), inset 0 1px 0 rgba(125, 211, 252, 0.14) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsCard::before {
       content: '' !important;
       position: absolute !important;
       top: 0 !important;
-      left: 10% !important;
-      right: 10% !important;
+      left: 12% !important;
+      right: 12% !important;
       height: 1.5px !important;
-      background: linear-gradient(90deg, transparent 0%, rgba(243, 210, 122, 0.85) 50%, transparent 100%) !important;
+      background: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.90) 50%, transparent 100%) !important;
       pointer-events: none !important;
       z-index: 2 !important;
-      box-shadow: 0 1px 10px rgba(212, 175, 55, 0.42) !important;
+      box-shadow: 0 1px 12px rgba(56, 189, 248, 0.48) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsCard > div:first-child {
+      border-bottom: 1px solid rgba(56, 189, 248, 0.28) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsCard > div:first-child > span {
+      color: #d9b95b !important;
+      text-shadow: none !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsCard > div:first-child > span > span {
+      background: rgba(56, 189, 248, 0.14) !important;
+      border: 1px solid rgba(56, 189, 248, 0.42) !important;
+      box-shadow: none !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsCard > div:first-child svg {
+      color: #7dd3fc !important;
+      filter: none !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsSourceBadge {
+      background: rgba(56, 189, 248, 0.14) !important;
+      border: 1px solid rgba(56, 189, 248, 0.44) !important;
+      color: #7dd3fc !important;
+      box-shadow: none !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsSourceBadge:hover {
+      background: rgba(56, 189, 248, 0.22) !important;
+      border-color: rgba(56, 189, 248, 0.66) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsList > a {
+      background: rgba(8, 17, 35, 0.88) !important;
+      border: 1px solid rgba(56, 189, 248, 0.26) !important;
+      box-shadow: none !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsList > a:hover {
+      background: rgba(13, 29, 58, 0.92) !important;
+      border-color: rgba(56, 189, 248, 0.52) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsList > a span.border {
+      background: rgba(56, 189, 248, 0.14) !important;
+      border-color: rgba(56, 189, 248, 0.36) !important;
+      color: #7dd3fc !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsList > a span.tabular-nums {
+      color: rgba(125, 211, 252, 0.72) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsList > a p,
+    body:not(.ui-light):not(.ui-industrial) #marketNewsList > a .text-slate-100,
+    body:not(.ui-light):not(.ui-industrial) #marketNewsList > a .text-slate-200 {
+      color: #e2e8f0 !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #marketNewsList > a .text-slate-400 {
+      color: rgba(148, 163, 184, 0.85) !important;
+    }
+
+    /* Kripto zlato (#cryptoGoldCard) */
+    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard {
+      background: linear-gradient(180deg, rgba(13, 29, 58, 0.93) 0%, rgba(10, 21, 42, 0.97) 100%) !important;
+      border: 1px solid rgba(56, 189, 248, 0.50) !important;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38), 0 0 16px rgba(56, 189, 248, 0.10), inset 0 1px 0 rgba(125, 211, 252, 0.14) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard > div:first-child {
+      border-bottom-color: rgba(56, 189, 248, 0.28) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard .cg-icon-box {
+      background: rgba(56, 189, 248, 0.14) !important;
+      border-color: rgba(56, 189, 248, 0.44) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard .cg-icon-box svg {
+      color: #d9b95b !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard .text-amber-200,
+    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard .text-amber-300,
+    body:not(.ui-light):not(.ui-industrial) #cryptoGoldPrice {
+      color: #d9b95b !important;
+      text-shadow: none !important;
+      filter: none !important;
+    }
+
+    /* Donja navigaciona traka (#bottomNavBar) */
+    body:not(.ui-light):not(.ui-industrial) #bottomNavBar .bottom-nav-indicator {
+      background: linear-gradient(180deg, rgba(56, 189, 248, 0.20) 0%, rgba(56, 189, 248, 0.08) 100%) !important;
+      border: 1px solid rgba(56, 189, 248, 0.56) !important;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.14) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #bottomNavBar .bottom-nav-indicator::after {
+      background: #38bdf8 !important;
+      opacity: 0.92 !important;
+      box-shadow: 0 0 8px rgba(56, 189, 248, 0.45) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #bottomNavBar .bottom-nav-btn.is-active {
+      color: #d9b95b !important;
+      border-color: rgba(56, 189, 248, 0.56) !important;
+      box-shadow: none !important;
+      background: transparent !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #bottomNavBar .bottom-nav-btn.is-active svg {
+      color: #d9b95b !important;
+      filter: none !important;
+    }
+
+    /* 2. Da Vinči (dark): warm obsidian surface & identical muted brass/gold borders/dividers on all 3 rows */
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard {
+      background: linear-gradient(180deg, rgba(30, 22, 14, 0.92) 0%, rgba(19, 14, 9, 0.95) 100%) !important;
+      border: 1px solid rgba(212, 175, 55, 0.42) !important;
+      border-radius: 0.5rem !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(253, 230, 138, 0.08) !important;
     }
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxRatesCard,
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioPulseCard {
-      position: relative !important;
-      border-bottom: none !important;
-    }
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxRatesCard::after,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioPulseCard::after {
-      content: '' !important;
-      position: absolute !important;
-      left: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      height: 1px !important;
-      background: linear-gradient(
-        90deg,
-        transparent 4%,
-        rgba(212, 175, 55, 0.22) 26%,
-        rgba(253, 230, 138, 0.52) 50%,
-        rgba(212, 175, 55, 0.22) 74%,
-        transparent 96%
-      ) !important;
-      pointer-events: none !important;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25) !important;
     }
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketSessionCard {
       border-bottom: none !important;
     }
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:hover,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:hover,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:hover,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:focus,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:focus,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:focus,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:focus-visible,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:focus-visible,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:focus-visible,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:active,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:active,
-    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:active {
-      border: none !important;
-      border-color: transparent !important;
-      border-width: 0 !important;
-      outline: none !important;
-      box-shadow: none !important;
-      min-height: 58px !important;
-      padding: 12px 18px !important;
-    }
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:hover,
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:hover,
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:hover {
-      background: radial-gradient(ellipse 80% 100% at 50% 50%, rgba(212, 175, 55, 0.10) 0%, transparent 72%) !important;
+      background: rgba(212, 175, 55, 0.07) !important;
     }
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn .rm-btn-title,
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn .rm-btn-title,
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn .rm-btn-title {
-      letter-spacing: 0.20em !important;
-      font-size: 11px !important;
-      font-weight: 800 !important;
-      background: linear-gradient(180deg, #fff4d1 0%, #d4af37 100%) !important;
-      -webkit-background-clip: text !important;
-      background-clip: text !important;
-      -webkit-text-fill-color: transparent !important;
-      color: #fde68a !important;
-      filter: drop-shadow(0 1px 6px rgba(212, 175, 55, 0.26)) !important;
+      color: #d8cfa2 !important;
     }
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxChevron,
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioChevron,
     body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketChevron {
-      color: rgba(243, 210, 122, 0.86) !important;
-      filter: drop-shadow(0 0 4px rgba(212, 175, 55, 0.42)) !important;
+      color: rgba(216, 207, 162, 0.72) !important;
     }
 
-    /* Svetli (light): clean white card with rounded individual buttons & identical borders */
+    /* 3. Svetli (light): clean white card with rounded individual buttons & identical borders */
     body.ui-light #ratioMarketGroupCard,
     body.ui-light.ui-industrial #ratioMarketGroupCard {
       background: #ffffff !important;
@@ -3554,273 +3631,226 @@
       color: rgba(15, 23, 42, 0.45) !important;
     }
   
-    /* === v132: ENGRAVED CHAMPAGNE-TO-ANTIQUE-GOLD METRIQ TITLE (Klasičan & Da Vinči) === */
-    body:not(.ui-light) #zsbBrandPill .zsb-brand-title {
-      letter-spacing: 0.20em !important;
-      background: linear-gradient(180deg, #fff4d1 0%, #d4af37 100%) !important;
-      -webkit-background-clip: text !important;
-      background-clip: text !important;
-      -webkit-text-fill-color: transparent !important;
-      color: #e6c66a !important;
-      filter: drop-shadow(0 1px 6px rgba(212, 175, 55, 0.28)) !important;
+    /* === v142: 2-COLUMN BENTO LAYOUT FOR #ratioMarketGroupCard (Row 1 full width + Row 2 side-by-side) === */
+    #ratioMarketGroupCard {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 0 !important;
+      align-items: stretch !important;
     }
-  
-    /* === v133: KLASIČAN UNIFIED BERZA SUITE (#exchangeStatusConsole + #ratioMarketGroupCard + #cryptoGoldCard) === */
-    /* Shared luxury obsidian-navy glass surface, rim & gold crown specular line across all 3 Berza cards */
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole,
-    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard {
-      position: relative !important;
-      overflow: hidden !important;
-      background:
-        radial-gradient(ellipse 90% 55% at 50% 0%, rgba(56, 189, 248, 0.14) 0%, transparent 65%),
-        radial-gradient(ellipse 75% 55% at 100% 100%, rgba(251, 191, 36, 0.10) 0%, transparent 72%),
-        linear-gradient(180deg, rgba(13, 27, 52, 0.94) 0%, rgba(7, 15, 32, 0.97) 100%) !important;
-      border: 1px solid rgba(251, 191, 36, 0.28) !important;
-      border-radius: 1.05rem !important;
-      box-shadow:
-        0 12px 30px rgba(0, 0, 0, 0.45),
-        0 0 24px rgba(56, 189, 248, 0.05),
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        inset 0 -1px 0 rgba(251, 191, 36, 0.08) !important;
+    #ratioMarketGroupCard #fxRatesCard {
+      grid-column: 1 / -1 !important;
     }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole::before,
-    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard::before {
-      content: '' !important;
-      position: absolute !important;
-      top: 0 !important;
-      left: 12% !important;
-      right: 12% !important;
-      height: 1.5px !important;
-      background: linear-gradient(90deg, transparent 0%, rgba(251, 191, 36, 0.72) 50%, transparent 100%) !important;
-      pointer-events: none !important;
-      z-index: 3 !important;
-      box-shadow: 0 1px 10px rgba(251, 191, 36, 0.35) !important;
+    #ratioMarketGroupCard #ratioPulseCard,
+    #ratioMarketGroupCard #marketSessionCard {
+      min-width: 0 !important;
+    }
+    /* Auto-expand to full width when drawer is open so content never feels cramped */
+    #ratioMarketGroupCard #ratioPulseCard:has(.grid-drawer.open),
+    #ratioMarketGroupCard #marketSessionCard:has(.grid-drawer.open) {
+      grid-column: 1 / -1 !important;
+    }
+    /* Keep side-by-side tile labels crisp on 1 line on mobile */
+    #ratioMarketGroupCard #ratioToggleBtn,
+    #ratioMarketGroupCard #marketToggleBtn {
+      padding: 12px 8px !important;
+      min-height: 54px !important;
+    }
+    #ratioMarketGroupCard #ratioToggleBtn .rm-btn-title,
+    #ratioMarketGroupCard #marketToggleBtn .rm-btn-title {
+      font-size: 10px !important;
+      letter-spacing: 0.08em !important;
+      white-space: nowrap !important;
     }
 
-    /* Replace rigid Tailwind divide-y / border-blue lines inside #exchangeStatusConsole with etched blue-gold hairline dividers */
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole > *,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole > * + * {
+    /* Klasičan: subtle vertical etched divider between bottom two bento tiles */
+    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioPulseCard:not(:has(.grid-drawer.open)) {
+      border-right: 1px solid rgba(56, 189, 248, 0.18) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioPulseCard::after {
+      display: none !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioPulseCard:has(.grid-drawer.open) {
+      border-right: none !important;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.18) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #marketSessionCard:has(.grid-drawer.open) {
+      border-top: 1px solid rgba(56, 189, 248, 0.18) !important;
+    }
+
+    /* Da Vinči: matching brass vertical divider between bottom two bento tiles */
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioPulseCard:not(:has(.grid-drawer.open)) {
+      border-bottom: none !important;
+      border-right: 1px solid rgba(212, 175, 55, 0.22) !important;
+    }
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioPulseCard:has(.grid-drawer.open) {
+      border-right: none !important;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.22) !important;
+    }
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketSessionCard:has(.grid-drawer.open) {
+      border-top: 1px solid rgba(212, 175, 55, 0.22) !important;
+    }
+
+    /* Svetli: clean rounded bento grid with uniform 6px gap */
+    body.ui-light #ratioMarketGroupCard,
+    body.ui-light.ui-industrial #ratioMarketGroupCard {
+      gap: 6px !important;
+      padding: 8px !important;
+    }
+    body.ui-light #ratioMarketGroupCard #fxRatesCard,
+    body.ui-light #ratioMarketGroupCard #ratioPulseCard,
+    body.ui-light #ratioMarketGroupCard #marketSessionCard,
+    body.ui-light.ui-industrial #ratioMarketGroupCard #fxRatesCard,
+    body.ui-light.ui-industrial #ratioMarketGroupCard #ratioPulseCard,
+    body.ui-light.ui-industrial #ratioMarketGroupCard #marketSessionCard {
+      margin-bottom: 0 !important;
+      border-right: none !important;
       border-top: none !important;
       border-bottom: none !important;
-      border-color: transparent !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #exchangeTickerBar,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #newsTickerBar,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #cryptoTickerBar,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #alarmTickerWrap {
-      position: relative !important;
-      border: none !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #exchangeTickerBar,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #alarmTickerWrap {
-      background: rgba(5, 12, 28, 0.42) !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #newsTickerBar,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #cryptoTickerBar {
-      background: rgba(8, 19, 40, 0.30) !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #exchangeTickerBar::after,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #newsTickerBar::after,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #cryptoTickerBar::after {
-      content: '' !important;
-      position: absolute !important;
-      left: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      height: 1px !important;
-      background: linear-gradient(
-        90deg,
-        transparent 3%,
-        rgba(56, 189, 248, 0.28) 28%,
-        rgba(251, 191, 36, 0.34) 50%,
-        rgba(56, 189, 248, 0.28) 72%,
-        transparent 97%
-      ) !important;
-      pointer-events: none !important;
-      z-index: 2 !important;
-    }
-
-    /* Middle status/PULS row & command bar row inside #exchangeStatusConsole */
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole > .grid {
-      position: relative !important;
-      background: rgba(8, 19, 40, 0.26) !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole > .grid::after {
-      content: '' !important;
-      position: absolute !important;
-      left: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      height: 1px !important;
-      background: linear-gradient(
-        90deg,
-        transparent 3%,
-        rgba(56, 189, 248, 0.28) 28%,
-        rgba(251, 191, 36, 0.34) 50%,
-        rgba(56, 189, 248, 0.28) 72%,
-        transparent 97%
-      ) !important;
-      pointer-events: none !important;
-      z-index: 2 !important;
-    }
-    /* Vertical divider between Alarm & Refresh buttons */
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #btnNotify {
-      position: relative !important;
-      border-right: none !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #btnNotify::after {
-      content: '' !important;
-      position: absolute !important;
-      top: 18% !important;
-      bottom: 18% !important;
-      right: 0 !important;
-      width: 1px !important;
-      background: linear-gradient(180deg, transparent 0%, rgba(251, 191, 36, 0.32) 50%, transparent 100%) !important;
-      pointer-events: none !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #btnRefreshLive {
-      border-left: none !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #btnNotify:hover,
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #btnRefreshLive:hover {
-      background: radial-gradient(ellipse 80% 100% at 50% 50%, rgba(251, 191, 36, 0.08) 0%, transparent 72%) !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #liveStatusPill {
-      background: rgba(16, 185, 129, 0.09) !important;
-      border: 1px solid rgba(52, 211, 153, 0.34) !important;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #auAgRatioBadge {
-      background:
-        radial-gradient(ellipse 90% 90% at 50% 0%, rgba(251, 191, 36, 0.12) 0%, transparent 65%),
-        linear-gradient(180deg, rgba(16, 30, 56, 0.92) 0%, rgba(9, 18, 36, 0.96) 100%) !important;
-      border: 1px solid rgba(251, 191, 36, 0.42) !important;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(253, 230, 138, 0.14) !important;
-      color: #fde68a !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole #exchangeDetailsDrawer {
-      background: rgba(5, 12, 28, 0.55) !important;
-    }
-
-    /* Clean internal divider & metallic gold header inside #cryptoGoldCard */
-    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard > div:first-child {
-      position: relative !important;
-      border-bottom: none !important;
-      padding-bottom: 10px !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard > div:first-child::after {
-      content: '' !important;
-      position: absolute !important;
-      left: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      height: 1px !important;
-      background: linear-gradient(
-        90deg,
-        transparent 2%,
-        rgba(56, 189, 248, 0.26) 28%,
-        rgba(251, 191, 36, 0.36) 50%,
-        rgba(56, 189, 248, 0.26) 72%,
-        transparent 98%
-      ) !important;
-      pointer-events: none !important;
-    }
-    body:not(.ui-light):not(.ui-industrial) #cryptoGoldCard .cg-icon-box {
-      background: rgba(251, 191, 36, 0.10) !important;
-      border: 1px solid rgba(251, 191, 36, 0.36) !important;
-      box-shadow: inset 0 1px 0 rgba(253, 230, 138, 0.15) !important;
     }
   
-    /* === v132: ANTI-FLICKER & SMOOTH ACCORDION PERFORMANCE (PULS + FX + RATIO + MARKET) === */
-    #autoRefreshInfoBtn,
-    #autoRefreshInfoBtn:hover,
-    #autoRefreshInfoBtn:focus,
-    #autoRefreshInfoBtn:focus-visible,
-    #autoRefreshInfoBtn:active,
-    #auAgRatioBadge {
+    /* === v132: KLASIČAN — light sky-blue frame & dividers on #exchangeStatusConsole === */
+    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole {
+      border: 1px solid rgba(56, 189, 248, 0.45) !important;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35), 0 0 18px rgba(56, 189, 248, 0.08) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole > :not([hidden]) ~ :not([hidden]) {
+      border-top-color: rgba(56, 189, 248, 0.32) !important;
+    }
+    body:not(.ui-light):not(.ui-industrial) #exchangeStatusConsole .divide-x > :not([hidden]) ~ :not([hidden]) {
+      border-left-color: rgba(56, 189, 248, 0.32) !important;
+    }
+  
+    /* === v134: GLOBAL ANTI-FLICKER, TAP-HIGHLIGHT KILL, CHEVRON ROTATION FIX & SMOOTH DRAWER PADDING === */
+    html.theme-switching,
+    html.theme-switching *,
+    html.theme-switching *::before,
+    html.theme-switching *::after,
+    html.theme-switching #ratioMarketGroupCard,
+    html.theme-switching #ratioMarketGroupCard::before,
+    html.theme-switching #ratioMarketGroupCard::after,
+    html.theme-switching #ratioMarketGroupCard *,
+    html.theme-switching #ratioMarketGroupCard *::before,
+    html.theme-switching #ratioMarketGroupCard *::after,
+    html.theme-switching #ratioMarketGroupCard #fxToggleBtn,
+    html.theme-switching #ratioMarketGroupCard #ratioToggleBtn,
+    html.theme-switching #ratioMarketGroupCard #marketToggleBtn,
+    html.theme-switching #ratioMarketGroupCard #fxChevron,
+    html.theme-switching #ratioMarketGroupCard #ratioChevron,
+    html.theme-switching #ratioMarketGroupCard #marketChevron,
+    html.theme-switching #ratioMarketGroupCard .rm-btn-title,
+    html.theme-switching #ratioMarketGroupCard .grid-drawer > .grid-drawer-inner,
+    html.theme-switching nav#viewTabs .view-tab,
+    html.theme-switching #bottomNavBar *,
+    html.theme-switching #bottomNavBar .bottom-nav-indicator,
+    html.theme-switching #bottomNavBar .bottom-nav-btn,
+    html.theme-switching #bottomNavBar .bottom-nav-btn svg,
+    html.theme-switching #bottomNavBar .bottom-nav-btn span {
+      transition: none !important;
+      transition-duration: 0s !important;
+      transition-delay: 0s !important;
+      animation-duration: 0s !important;
+      animation-delay: 0s !important;
+    }
+    button, a, [role="button"], .bottom-nav-btn, .ui-style-btn {
       -webkit-tap-highlight-color: transparent !important;
-      outline: none !important;
     }
-    /* Isolate repaint of the outer card that holds all 4 collapsible drawers (stops backdrop-blur strobe on mobile Chrome) */
-    header .max-w-2xl.mx-auto.w-full.backdrop-blur-md {
-      -webkit-backdrop-filter: none !important;
-      backdrop-filter: none !important;
-      contain: layout style;
-      transform: translateZ(0);
+    #ratioMarketGroupCard #fxChevron,
+    #ratioMarketGroupCard #ratioChevron,
+    #ratioMarketGroupCard #marketChevron {
+      transform: rotate(0deg) !important;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    /* Smooth GPU-isolated drawer transitions (no snapping padding-bottom jump) */
-    .grid-drawer {
-      display: grid;
-      grid-template-rows: 0fr;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      contain: layout style;
-      transition:
-        grid-template-rows 0.24s cubic-bezier(0.22, 1, 0.36, 1),
-        opacity 0.18s ease,
-        visibility 0s linear 0.24s;
+    #ratioMarketGroupCard #fxToggleBtn[aria-expanded="true"] #fxChevron,
+    #ratioMarketGroupCard #ratioToggleBtn[aria-expanded="true"] #ratioChevron,
+    #ratioMarketGroupCard #marketToggleBtn[aria-expanded="true"] #marketChevron,
+    #ratioMarketGroupCard #fxChevron.rotate-180,
+    #ratioMarketGroupCard #ratioChevron.rotate-180,
+    #ratioMarketGroupCard #marketChevron.rotate-180 {
+      transform: rotate(180deg) !important;
     }
-    .grid-drawer.open {
-      grid-template-rows: 1fr;
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
-      transition:
-        grid-template-rows 0.26s cubic-bezier(0.22, 1, 0.36, 1),
-        opacity 0.20s ease 0.03s,
-        visibility 0s;
-    }
-    .grid-drawer > .grid-drawer-inner {
-      min-height: 0;
-      overflow: hidden;
-      backface-visibility: hidden;
-      transform: translateZ(0);
-    }
-    /* Keep bottom padding inside the sliding child instead of snapping on .open */
     #ratioMarketGroupCard .grid-drawer > .grid-drawer-inner {
       padding-left: 14px !important;
       padding-right: 14px !important;
       padding-bottom: 0 !important;
+      transition: padding-bottom 0.22s cubic-bezier(0.22, 1, 0.36, 1);
     }
     #ratioMarketGroupCard .grid-drawer.open > .grid-drawer-inner {
-      padding-bottom: 0 !important;
-    }
-    #ratioMarketGroupCard .grid-drawer > .grid-drawer-inner > * {
       padding-bottom: 14px !important;
     }
-    /* Reliable chevron rotation driven by aria-expanded (fixes JS inline style vs !important clash) */
-    #ratioMarketGroupCard button[aria-expanded="false"] #fxChevron,
-    #ratioMarketGroupCard button[aria-expanded="false"] #ratioChevron,
-    #ratioMarketGroupCard button[aria-expanded="false"] #marketChevron {
-      transform: rotate(0deg) !important;
+    #bottomNavBar .bottom-nav-indicator {
+      will-change: transform;
     }
-    #ratioMarketGroupCard button[aria-expanded="true"] #fxChevron,
-    #ratioMarketGroupCard button[aria-expanded="true"] #ratioChevron,
-    #ratioMarketGroupCard button[aria-expanded="true"] #marketChevron {
-      transform: rotate(180deg) !important;
+
+  
+    /* === v135: DA VINČI EXACT PARITY LOCK (overrides older pos=116531 rule) === */
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:focus,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:focus,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:focus,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:focus-visible,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:focus-visible,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:focus-visible,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:active,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:active,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:active {
+      background: transparent !important;
+      background-image: none !important;
+      border: 0 none transparent !important;
+      border-color: transparent !important;
+      border-width: 0 !important;
+      border-style: none !important;
+      border-radius: 0 !important;
+      outline: none !important;
+      box-shadow: none !important;
     }
-    #exchangeDetailsDrawer,
-    #fxDrawer,
-    #ratioDrawer,
-    #marketDrawer {
-      transform: translateZ(0);
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #fxToggleBtn:hover,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #ratioToggleBtn:hover,
+    body.ui-industrial:not(.ui-light) #ratioMarketGroupCard #marketToggleBtn:hover {
+      background: rgba(212, 175, 55, 0.07) !important;
+      border: 0 none transparent !important;
+      border-color: transparent !important;
+      border-width: 0 !important;
+      border-style: none !important;
+      border-radius: 0 !important;
+      outline: none !important;
+      box-shadow: none !important;
     }
-    /* Reduce heavy paint cost on metallic titles while keeping look */
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn .rm-btn-title,
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn .rm-btn-title,
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn .rm-btn-title {
-      filter: none !important;
-      text-shadow: 0 1px 6px rgba(251, 191, 36, 0.16) !important;
+  
+    /* === v136: SVETLI EXACT PARITY LOCK (overrides older #f1f5f9 & #0284c7 rules) === */
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn:focus,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn:focus,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn:focus,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn:focus-visible,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn:focus-visible,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn:focus-visible,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn:active,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn:active,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn:active {
+      background: #f8fafc !important;
+      background-image: none !important;
+      border: 1px solid rgba(15, 23, 42, 0.10) !important;
+      border-radius: 0.75rem !important;
+      outline: none !important;
+      box-shadow: none !important;
     }
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #fxChevron,
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #ratioChevron,
-    body:not(.ui-light):not(.ui-industrial) #ratioMarketGroupCard #marketChevron {
-      filter: none !important;
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #fxToggleBtn:hover,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #ratioToggleBtn:hover,
+    body.ui-light:not(.ui-industrial) #ratioMarketGroupCard #marketToggleBtn:hover {
+      background: #f1f5f9 !important;
+      border: 1px solid rgba(15, 23, 42, 0.16) !important;
+      border-radius: 0.75rem !important;
+      outline: none !important;
+      box-shadow: none !important;
     }
   </style>
 </head>
-<body id="appBody" class="text-slate-100 min-h-screen pb-10 transition-colors duration-300" style="background: linear-gradient(135deg, #06283d 0%, #0d4a6b 50%, #041b29 100%);">
+<body id="appBody" class="text-slate-100 min-h-screen pb-10" style="background: linear-gradient(135deg, #06283d 0%, #0d4a6b 50%, #041b29 100%);">
   <!-- Gornja traka sa gradijentom -->
   <div class="bg-gradient-to-b from-blue-600/20 via-blue-950/40 to-transparent border-b border-blue-800/50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 space-y-2.5">
@@ -3878,7 +3908,7 @@
         </div>
 
         <!-- Objedinjena simetrična Metriq + Uživo kartica -->
-        <div class="max-w-2xl mx-auto w-full bg-slate-950/70 backdrop-blur-md border border-slate-700/60 rounded-2xl p-4 text-sm space-y-3.5 shadow-xl shadow-black/25">
+        <div id="metriqHeroCard" class="max-w-2xl mx-auto w-full bg-slate-950/70 backdrop-blur-md border border-slate-700/60 rounded-2xl p-4 text-sm space-y-3.5 shadow-xl shadow-black/25">
           <!-- Gornji red: simetrično centriran spojeni logo + Metriq u okviru, desno neuokvirena strelica -->
           <div class="flex flex-col items-center">
             <div class="w-full flex items-center justify-center">
@@ -4927,6 +4957,8 @@
       const normalized = (styleKey === 'industrial' || styleKey === 'light') ? styleKey : 'classic';
       const isInd = normalized === 'industrial';
       const isLight = normalized === 'light';
+      const rootEl = document.documentElement;
+      rootEl.classList.add('theme-switching');
       document.body.classList.toggle('ui-industrial', isInd);
       document.body.classList.toggle('ui-light', isLight);
       document.querySelectorAll('.ui-style-btn').forEach((b) => {
@@ -4941,6 +4973,12 @@
         localStorage.removeItem('zsi_color_mode');
       } catch (e) {}
       if (typeof updateChartsTheme === 'function') updateChartsTheme(isLight);
+      void document.body.offsetHeight;
+      if (window.__themeSwitchTimer) clearTimeout(window.__themeSwitchTimer);
+      window.__themeSwitchTimer = setTimeout(() => {
+        rootEl.classList.remove('theme-switching');
+        window.__themeSwitchTimer = null;
+      }, 90);
     }
 
     const uiStylePickerEl = document.getElementById('uiStylePicker');
@@ -5053,8 +5091,7 @@
       const showMarketConsole = (targetView === 'exchange' || targetView === 'all');
       const exConsole = document.getElementById('exchangeStatusConsole');
       if (exConsole) exConsole.classList.toggle('hidden', !showMarketConsole);
-      const fxBtn = document.getElementById('fxToggleBtn');
-      if (fxBtn && fxBtn.parentElement) fxBtn.parentElement.classList.toggle('hidden', !showMarketConsole);
+      // #fxSubCardsRow already wraps #ratioMarketGroupCard
       const fxSubRow = document.getElementById('fxSubCardsRow');
       if (fxSubRow) fxSubRow.classList.toggle('hidden', !showMarketConsole);
       syncBottomNav(targetView);
